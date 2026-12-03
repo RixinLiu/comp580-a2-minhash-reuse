@@ -1,0 +1,6 @@
+[submodule "vendor/Assignment2_COMP_580"]
+	path = vendor/Assignment2_COMP_580
+	url = https://github.com/sahiljoshi515/Assignment2_COMP_580
+[submodule "vendor/Spartacus"]
+	path = vendor/Spartacus
+	url = https://github.com/sahiljoshi515/Spartacus
