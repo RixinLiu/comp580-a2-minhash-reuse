@@ -155,7 +155,12 @@ def schema_for(record):
 
 
 def _same(answer_a, answer_b):
-    return json.dumps(answer_a, sort_keys=True) == json.dumps(answer_b, sort_keys=True)
+    """Equal on the keys both answers have, ignoring case and punctuation (an agent's
+    verified answer may carry extra keys or write r-07 for R-07)."""
+    shared = set(answer_a) & set(answer_b)
+    return bool(shared) and all(
+        _code(json.dumps(answer_a[key], sort_keys=True)) == _code(json.dumps(answer_b[key], sort_keys=True))
+        for key in shared)
 
 
 class ReusePolicy:

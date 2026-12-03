@@ -39,10 +39,11 @@ from policy import ReusePolicy  # noqa: E402
 MODEL = "gemini-3.5-flash-lite"
 PROMPT = "Read INSTRUCTIONS.md and follow it: solve the task in task.json and write answer.json."
 MAX_TURNS = 40
-ATTEMPTS = 3  # tries per task when the model API itself fails
+ATTEMPTS = 6  # tries per task when the model API itself fails, with a growing pause
 CONFIGS = {"baseline": (False, False), "task": (True, False),
            "content": (False, True), "both": (True, True)}  # (task reuse, content reuse)
 _write_lock = threading.Lock()
+_stop = threading.Event()  # set when the API keeps failing; a later run resumes
 
 
 class Throttle:
@@ -163,18 +164,24 @@ def solve(dataset_dir, task, workdir, policy, fold_content):
         record["reused"] = True
     else:
         for attempt in range(ATTEMPTS):
+            if _stop.is_set():
+                raise RuntimeError("stopped: the model API kept failing")
             prepare_workdir(dataset_dir, task, workdir)
             try:
                 usage = run_agent(workdir, fold_content)
-                record.pop("error", None)
             except Exception as error:  # the model API failed, not the agent: try again
-                record["error"] = "%s: %s" % (type(error).__name__, error)
-                time.sleep(5 * (attempt + 1))
+                failure = "%s: %s" % (type(error).__name__, error)
+                print("API failure on %s, attempt %d: %s" % (task["tid"], attempt + 1, failure[:300]),
+                      flush=True)
+                time.sleep(30 * (attempt + 1))
                 continue
             with open(workdir + ".transcript.json", "w", encoding="utf-8") as handle:
                 json.dump(usage.pop("transcript"), handle)
             record.update(usage)
             break
+        else:  # no attempt got through: stop the whole run rather than record a false failure
+            _stop.set()
+            raise RuntimeError("the model API failed %d times on %s: %s" % (ATTEMPTS, task["tid"], failure))
     record["answer"] = read_answer(answer_path)
     record["passed"] = verify(dataset_dir, task["tid"], answer_path)
     record["seconds"] = record["lookup_seconds"] + record["agent_seconds"]
@@ -187,7 +194,7 @@ def read_records(path):
         return {}
     with open(path, encoding="utf-8") as handle:
         records = [json.loads(line) for line in handle if line.strip()]
-    return {record["tid"]: record for record in records if "error" not in record}
+    return {record["tid"]: record for record in records}
 
 
 def write_records(path, records):
@@ -254,13 +261,19 @@ def main(argv=None):
     args = parser.parse_args(argv)
     os.makedirs(args.out, exist_ok=True)
     THROTTLE.gap = 60.0 / args.rpm if args.rpm else 0.0
-    streams = [(name if os.path.isdir(name) else os.path.join(args.root, name), config)
-               for name in args.datasets for config in args.configs]
+    streams = [(os.path.join(args.root, name) if os.path.isdir(os.path.join(args.root, name)) else name,
+                config) for name in args.datasets for config in args.configs]
+    failures = []
     with ThreadPoolExecutor(args.workers) as pool, ThreadPoolExecutor(len(streams)) as outer:
         jobs = [outer.submit(run_stream, dataset_dir, config, args.out, args.work,
                              args.limit, pool, args.threshold) for dataset_dir, config in streams]
         for job in jobs:
-            job.result()
+            try:
+                job.result()
+            except RuntimeError as error:
+                failures.append(str(error))
+    if failures:
+        sys.exit("run stopped, rerun the same command to resume: %s" % failures[0])
 
 
 if __name__ == "__main__":

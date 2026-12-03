@@ -5,6 +5,7 @@ exact Jaccard similarity, a fold can be turned back into the original output lin
 line, and the reuse policy refuses a near-copy whose answer differs.
 """
 
+import os
 import random
 import re
 import unittest
@@ -80,6 +81,27 @@ class ContentTest(unittest.TestCase):
             folded = reuse.fold("second", "\n".join(new))
             self.assertTrue(folded.startswith("[reuse]"))
             self.assertEqual(unfold(folded, base), new)
+
+    def test_folds_of_the_provided_corpora_are_exact(self):
+        root = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                            "vendor", "Assignment2_COMP_580", "assignment2", "datasets")
+        if not os.path.isdir(root):
+            self.skipTest("datasets submodule not checked out")
+        folds = 0
+        for dataset in ("hosts", "configs", "code", "revisions"):
+            scenarios = os.path.join(root, dataset, "env", "scenarios")
+            for scenario in sorted(os.listdir(scenarios))[:6]:
+                reuse = content.ContentReuse()
+                for folder, _, names in sorted(os.walk(os.path.join(scenarios, scenario))):
+                    for name in sorted(names):
+                        with open(os.path.join(folder, name), encoding="utf-8") as handle:
+                            text = handle.read()
+                        folded = reuse.fold(name, text)
+                        if folded is not text:
+                            base = re.search(r"(?:the same as|identical to) `([^`]+)` above", folded).group(1)
+                            self.assertEqual(unfold(folded, reuse.shown[base]), text.split("\n"))
+                            folds += 1
+        self.assertGreater(folds, 100)
 
     def test_declines_when_a_fold_would_not_be_shorter(self):
         rng = random.Random(3)

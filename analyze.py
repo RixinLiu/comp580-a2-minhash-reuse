@@ -14,6 +14,7 @@ import json
 import os
 import tempfile
 
+import content
 import run
 from policy import ReusePolicy
 
@@ -113,7 +114,35 @@ def sweep(results, root, datasets):
     return rows
 
 
-def figures(table, sweep_rows, datasets, out_dir):
+def fold_table(root, datasets):
+    """Markdown: what the content layer does when every file of a scenario is read in turn.
+
+    No model is involved: each scenario's files go through read_file and the content
+    layer in listing order, which is the most repetition an agent could meet.
+    """
+    lines = ["| dataset | files read | folded | characters in | characters out | saved | overhead per file (ms) |",
+             "|---|---:|---:|---:|---:|---:|---:|"]
+    for dataset in datasets:
+        scenarios = os.path.join(root, dataset, "env", "scenarios")
+        if not os.path.isdir(scenarios):
+            continue
+        total = {"outputs": 0, "folded": 0, "chars_in": 0, "chars_out": 0, "seconds": 0.0}
+        for scenario in sorted(os.listdir(scenarios)):
+            workdir = os.path.join(scenarios, scenario)
+            tools = {tool.name: tool for tool in run.spartacus_tools.core_tools(workdir)}
+            layer = content.ContentReuse()
+            read_file = layer.wrap(tools.values())[0]
+            for path in tools["list_files"].run().split("\n"):
+                read_file.run(path=path)
+            for key in total:
+                total[key] += layer.stats[key]
+        lines.append("| %s | %d | %d | %d | %d | %.0f%% | %.1f |" % (
+            dataset, total["outputs"], total["folded"], total["chars_in"], total["chars_out"],
+            100.0 * (1 - total["chars_out"] / total["chars_in"]), 1000.0 * total["seconds"] / total["outputs"]))
+    return "\n".join(lines)
+
+
+def figures(table, sweep_rows, datasets, out_dir, results):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -170,7 +199,18 @@ def figures(table, sweep_rows, datasets, out_dir):
     fig.tight_layout()
     fig.savefig(os.path.join(out_dir, "overhead_vs_savings.png"), dpi=160)
 
-    # 4. The similarity threshold: tasks reused and wrong answers reused.
+    # 4. The MinHash estimate against the exact Jaccard similarity it estimates.
+    pairs = [(r["similarity"], r["estimate"]) for d in have for r in load(results, d, "task") if r.get("source")]
+    if pairs:
+        fig, axis = plt.subplots(figsize=(4.6, 4.4))
+        axis.scatter([p[0] for p in pairs], [p[1] for p in pairs], s=10, alpha=0.6)
+        axis.plot([0, 1], [0, 1], color="#7f7f7f", linewidth=1, linestyle="--")
+        axis.set_xlabel("exact Jaccard similarity to the closest record")
+        axis.set_ylabel("MinHash estimate (128 hash functions)")
+        fig.tight_layout()
+        fig.savefig(os.path.join(out_dir, "estimate_vs_exact.png"), dpi=160)
+
+    # 5. The similarity threshold: tasks reused and wrong answers reused.
     swept = [d for d in datasets if any(r["dataset"] == d for r in sweep_rows)]
     if swept:
         fig, axes = plt.subplots(2, len(swept), figsize=(3.1 * len(swept), 5.2), sharex=True, squeeze=False)
@@ -206,7 +246,11 @@ def main(argv=None):
         with open(sweep_path, "w", encoding="utf-8") as handle:
             json.dump(sweep(args.results, args.root, args.datasets), handle, indent=1)
     sweep_rows = json.load(open(sweep_path)) if os.path.exists(sweep_path) else []
-    figures(table, sweep_rows, args.datasets, args.figures)
+    folds = fold_table(args.root, ["hosts", "configs", "code", "revisions", "threads", "logs"])
+    with open(os.path.join(args.results, "folding.md"), "w", encoding="utf-8") as handle:
+        handle.write(folds + "\n")
+    print(folds)
+    figures(table, sweep_rows, args.datasets, args.figures, args.results)
 
 
 if __name__ == "__main__":
