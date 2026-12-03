@@ -29,7 +29,7 @@ library; `analyze.py` needs `matplotlib` for the figures.
 ## Reproducing the experiments
 
 ```sh
-# the four configurations on the eight datasets of the report
+# the four configurations on the eight datasets of the report (these are the defaults)
 python3 run.py --datasets tickets bugs docs citations hosts configs code revisions \
                --configs baseline task content both
 
@@ -38,7 +38,9 @@ python3 analyze.py --sweep
 ```
 
 `run.py` writes one JSON line per task to `results/<dataset>.<config>.jsonl` and resumes from those
-files, so an interrupted run continues where it stopped. Useful options: `--limit N` (first N tasks
+files, so an interrupted run continues where it stopped. The key can also be put in a `.env` file
+beside `run.py`; if only `OPENROUTER_API_KEY` is set, the same model is called through OpenRouter
+over the harness's OpenAI-format route. Useful options: `--limit N` (first N tasks
 of each dataset), `--workers N` (agent runs in flight), `--rpm N` (stay under a requests-per-minute
 quota; the time spent waiting is excluded from the reported times), `--threshold X` (fix the
 task-reuse threshold instead of deriving it from the history). A dataset can also be given as a path

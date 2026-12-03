@@ -1,6 +1,7 @@
 """Run the agent on the provided datasets, with or without the two reuse layers.
 
-    python run.py --datasets tickets configs --configs baseline task content both
+    python run.py                                   # the eight datasets, all four configurations
+    python run.py --datasets tickets configs --configs baseline task
 
 Four configurations use the same model, prompt, tools and turn limit:
 
@@ -18,6 +19,7 @@ verify.py reads it. One JSON line per task goes to <out>/<dataset>.<config>.json
 import argparse
 import json
 import os
+import platform
 import re
 import shutil
 import subprocess
@@ -31,19 +33,24 @@ DATASETS = os.path.join(HERE, "vendor", "Assignment2_COMP_580", "assignment2", "
 sys.path.insert(0, os.environ.get("SPARTACUS_HOME", os.path.join(HERE, "vendor", "Spartacus")))
 
 from spartacus import Harness  # noqa: E402
+from spartacus import config as spartacus_config  # noqa: E402
+from spartacus import models as spartacus_models  # noqa: E402
+from spartacus import provider as spartacus_provider  # noqa: E402
 from spartacus import tools as spartacus_tools  # noqa: E402
 
 import content  # noqa: E402
 from policy import ReusePolicy  # noqa: E402
 
 MODEL = "gemini-3.5-flash-lite"
+REPORTED = ["tickets", "bugs", "docs", "citations", "hosts", "configs", "code", "revisions"]
 PROMPT = "Read INSTRUCTIONS.md and follow it: solve the task in task.json and write answer.json."
 MAX_TURNS = 40
 ATTEMPTS = 6  # tries per task when the model API itself fails, with a growing pause
 CONFIGS = {"baseline": (False, False), "task": (True, False),
            "content": (False, True), "both": (True, True)}  # (task reuse, content reuse)
 _write_lock = threading.Lock()
-_stop = threading.Event()  # set when the API keeps failing; a later run resumes
+_stop = threading.Event()  # set on Ctrl-C or when the API keeps failing; a later run resumes
+_slots = threading.BoundedSemaphore(1)  # agent runs in flight; main() sets the size
 
 
 class Throttle:
@@ -165,10 +172,11 @@ def solve(dataset_dir, task, workdir, policy, fold_content):
     else:
         for attempt in range(ATTEMPTS):
             if _stop.is_set():
-                raise RuntimeError("stopped: the model API kept failing")
+                raise RuntimeError("stopped before %s" % task["tid"])
             prepare_workdir(dataset_dir, task, workdir)
             try:
-                usage = run_agent(workdir, fold_content)
+                with _slots:
+                    usage = run_agent(workdir, fold_content)
             except Exception as error:  # the model API failed, not the agent: try again
                 failure = "%s: %s" % (type(error).__name__, error)
                 print("API failure on %s, attempt %d: %s" % (task["tid"], attempt + 1, failure[:300]),
@@ -230,7 +238,7 @@ def run_stream(dataset_dir, config, out_dir, work_root, limit, pool, threshold=N
                    "history": len(history)}, handle)
     records = []
     for task in tasks:  # in arrival order: a verified answer can serve a later task
-        record = pool.submit(one, task, policy).result()
+        record = one(task, policy)
         if record["passed"] and not record["reused"]:
             policy.add(task, record["answer"], task["tid"])
         records.append(record)
@@ -244,36 +252,73 @@ def _brief(record):
     return "%s  %s  %.1fs" % ("PASS" if record["passed"] else "FAIL", how, record["seconds"])
 
 
+def connect():
+    """Find the API key, pick the route to the model and check that the model answers.
+
+    A key in the environment or in a .env file beside this script is used. With
+    GEMINI_API_KEY the harness calls Google directly. With only OPENROUTER_API_KEY the
+    same model is called through OpenRouter over the harness's OpenAI-format route.
+    """
+    global MODEL
+    spartacus_config.load(os.path.join(HERE, ".env"))
+    route = "google"
+    if not any(os.environ.get(key) for key in spartacus_models.PROVIDERS["gemini"]["keys"]):
+        if not os.environ.get("OPENROUTER_API_KEY"):
+            sys.exit("no API key: set GEMINI_API_KEY (or OPENROUTER_API_KEY), or put it in %s"
+                     % os.path.join(HERE, ".env"))
+        spartacus_models.PROVIDERS["openai"]["base"] = "https://openrouter.ai/api/v1"
+        os.environ["OPENAI_API_KEY"] = os.environ["OPENROUTER_API_KEY"]
+        MODEL, route = "openai:google/" + MODEL, "openrouter"
+    try:
+        spartacus_provider.complete(MODEL, "", [{"role": "user", "text": "Reply with OK."}])
+    except Exception as error:
+        sys.exit("the model did not answer, nothing was run: %s" % str(error)[:400])
+    return route
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("--datasets", nargs="+", required=True,
+    parser.add_argument("--datasets", nargs="+", default=REPORTED,
                         help="dataset names under --root, or paths to dataset directories")
     parser.add_argument("--configs", nargs="+", default=list(CONFIGS), choices=list(CONFIGS))
     parser.add_argument("--root", default=DATASETS, help="directory holding the datasets")
     parser.add_argument("--out", default=os.path.join(HERE, "results"))
     parser.add_argument("--work", default=os.path.join(HERE, "work"), help="per-task working directories")
     parser.add_argument("--limit", type=int, default=0, help="only the first N tasks of each dataset")
-    parser.add_argument("--workers", type=int, default=8, help="agent runs in flight at once")
+    parser.add_argument("--workers", type=int, default=12, help="agent runs in flight at once")
     parser.add_argument("--rpm", type=float, default=0,
                         help="model requests per minute to stay under (0: no limit)")
     parser.add_argument("--threshold", type=float, default=None,
                         help="fix the task-reuse threshold instead of deriving it from history")
     args = parser.parse_args(argv)
+    global _slots
+    route = connect()
     os.makedirs(args.out, exist_ok=True)
     THROTTLE.gap = 60.0 / args.rpm if args.rpm else 0.0
+    _slots = threading.BoundedSemaphore(args.workers)
+    with open(os.path.join(args.out, "run_info.json"), "w", encoding="utf-8") as handle:
+        json.dump({"model": MODEL, "route": route, "workers": args.workers, "rpm": args.rpm,
+                   "python": platform.python_version(), "machine": platform.platform(),
+                   "started": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}, handle)
     streams = [(os.path.join(args.root, name) if os.path.isdir(os.path.join(args.root, name)) else name,
                 config) for name in args.datasets for config in args.configs]
     failures = []
     with ThreadPoolExecutor(args.workers) as pool, ThreadPoolExecutor(len(streams)) as outer:
         jobs = [outer.submit(run_stream, dataset_dir, config, args.out, args.work,
                              args.limit, pool, args.threshold) for dataset_dir, config in streams]
-        for job in jobs:
-            try:
-                job.result()
-            except RuntimeError as error:
-                failures.append(str(error))
+        try:
+            for job in jobs:
+                try:
+                    job.result()
+                except RuntimeError as error:
+                    failures.append(str(error))
+        except KeyboardInterrupt:  # let the agent runs in flight finish, start no new ones
+            _stop.set()
+            pool.shutdown(cancel_futures=True)
+            failures.insert(0, "interrupted")
     if failures:
         sys.exit("run stopped, rerun the same command to resume: %s" % failures[0])
+    print("all done: results are in %s" % args.out)
 
 
 if __name__ == "__main__":
