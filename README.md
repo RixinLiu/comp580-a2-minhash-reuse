@@ -45,21 +45,13 @@ python3 analyze.py --sweep
 report/build.sh
 ```
 
-The records in `results/` were produced through Vertex AI, with the same arguments:
-
-```sh
-gcloud auth login
-python3 vertex.py <gcp-project>        # then any run.py arguments
-```
-
-`vertex.py` changes where the harness's requests are sent and how they are authenticated, and puts
-the results of one turn's tool calls into one turn, which Vertex AI requires. It edits no file.
+The records in `results/` were produced with the model served by Vertex AI:
+`python3 vertex.py <gcp-project>` takes the same arguments as `run.py`.
 
 `results/` holds the records of the reported runs; delete it to start from nothing.
 `run.py` writes one JSON line per task to `results/<dataset>.<config>.jsonl` and resumes from those
 files, so an interrupted run continues where it stopped. The key can also be put in a `.env` file
-beside `run.py`; if only `OPENROUTER_API_KEY` is set, the same model is called through OpenRouter
-over the harness's OpenAI-format route. Useful options: `--limit N` (first N tasks
+beside `run.py`. Useful options: `--limit N` (first N tasks
 of each dataset), `--workers N` (agent runs in flight), `--rpm N` (stay under a requests-per-minute
 quota; the time spent waiting is excluded from the reported times), `--threshold X` (fix the
 task-reuse threshold instead of deriving it from the history). A dataset can also be given as a path

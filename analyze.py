@@ -247,7 +247,7 @@ def figures(table, sweep_rows, datasets, out_dir, results):
     if swept:
         columns = 4
         blocks = -(-len(swept) // columns)
-        fig, axes = plt.subplots(2 * blocks, columns, figsize=(3.3 * columns, 4.4 * blocks), sharex=True, squeeze=False)
+        fig, axes = plt.subplots(2 * blocks, columns, figsize=(3.3 * columns, 3.3 * blocks), sharex=True, squeeze=False)
         for position, dataset in enumerate(swept):
             upper, lower = axes[2 * (position // columns)][position % columns], axes[2 * (position // columns) + 1][position % columns]
             for variant in VARIANTS:

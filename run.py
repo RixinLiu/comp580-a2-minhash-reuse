@@ -34,7 +34,6 @@ sys.path.insert(0, os.environ.get("SPARTACUS_HOME", os.path.join(HERE, "vendor",
 
 from spartacus import Harness  # noqa: E402
 from spartacus import config as spartacus_config  # noqa: E402
-from spartacus import models as spartacus_models  # noqa: E402
 from spartacus import provider as spartacus_provider  # noqa: E402
 from spartacus import tools as spartacus_tools  # noqa: E402
 
@@ -253,27 +252,12 @@ def _brief(record):
 
 
 def connect():
-    """Find the API key, pick the route to the model and check that the model answers.
-
-    A key in the environment or in a .env file beside this script is used. With
-    GEMINI_API_KEY the harness calls Google directly. With only OPENROUTER_API_KEY the
-    same model is called through OpenRouter over the harness's OpenAI-format route.
-    """
-    global MODEL
+    """Load a key from a .env file beside this script, if any, and check that the model answers."""
     spartacus_config.load(os.path.join(HERE, ".env"))
-    route = "google"
-    if not any(os.environ.get(key) for key in spartacus_models.PROVIDERS["gemini"]["keys"]):
-        if not os.environ.get("OPENROUTER_API_KEY"):
-            sys.exit("no API key: set GEMINI_API_KEY (or OPENROUTER_API_KEY), or put it in %s"
-                     % os.path.join(HERE, ".env"))
-        spartacus_models.PROVIDERS["openai"]["base"] = "https://openrouter.ai/api/v1"
-        os.environ["OPENAI_API_KEY"] = os.environ["OPENROUTER_API_KEY"]
-        MODEL, route = "openai:google/" + MODEL, "openrouter"
     try:
         spartacus_provider.complete(MODEL, "", [{"role": "user", "text": "Reply with OK."}])
     except Exception as error:
         sys.exit("the model did not answer, nothing was run: %s" % str(error)[:400])
-    return route
 
 
 def main(argv=None):
@@ -292,12 +276,12 @@ def main(argv=None):
                         help="fix the task-reuse threshold instead of deriving it from history")
     args = parser.parse_args(argv)
     global _slots
-    route = connect()
+    connect()
     os.makedirs(args.out, exist_ok=True)
     THROTTLE.gap = 60.0 / args.rpm if args.rpm else 0.0
     _slots = threading.BoundedSemaphore(args.workers)
     with open(os.path.join(args.out, "run_info.json"), "w", encoding="utf-8") as handle:
-        json.dump({"model": MODEL, "route": route, "workers": args.workers, "rpm": args.rpm,
+        json.dump({"model": MODEL, "workers": args.workers, "rpm": args.rpm,
                    "python": platform.python_version(), "machine": platform.platform(),
                    "started": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}, handle)
     streams = [(os.path.join(args.root, name) if os.path.isdir(os.path.join(args.root, name)) else name,

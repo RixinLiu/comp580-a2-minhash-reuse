@@ -16,7 +16,7 @@ import pypandoc
 
 pypandoc.convert_file(
     "report-full.md", "pdf", outputfile="report.pdf",
-    extra_args=["--pdf-engine=pdflatex", "-V", "geometry:margin=0.85in", "-V", "fontsize=10pt",
+    extra_args=["--pdf-engine=pdflatex", "-V", "geometry:margin=0.75in", "-V", "fontsize=10pt",
                 "-V", "fontfamily=mathpazo", "-V", "colorlinks=true",
                 "-V", "header-includes=\\usepackage{courier}\\usepackage{float}\\floatplacement{figure}{H}"],
 )
