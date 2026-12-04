@@ -48,29 +48,60 @@ def summarise(records):
 
 def summary_table(results, datasets):
     """Markdown: one row per dataset and configuration, with change against the baseline."""
-    lines = ["| dataset | config | tasks | accuracy | reused (wrong) | model requests | tool calls "
-             "| input tokens | time (s) | MinHash overhead (s) |", "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    lines = ["| dataset | config | tasks | accuracy | reused (wrong) | requests | tool calls "
+             "| input tokens | time (s) | overhead (s) |", "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
     table = {}
-    for dataset in datasets:
+    for dataset in list(datasets) + ["ALL"]:
         for config in CONFIGS:
-            records = load(results, dataset, config)
+            records = [r for d in (datasets if dataset == "ALL" else [dataset]) for r in load(results, d, config)]
             if not records:
                 continue
             row = table[dataset, config] = summarise(records)
             base = table.get((dataset, "baseline"), row)
 
-            def cell(metric, fmt="%d"):
+            def cell(metric, fmt="%d", unit=1):
                 change = 100.0 * (row[metric] - base[metric]) / base[metric] if base[metric] else 0.0
-                return (fmt % row[metric]) + ("" if config == "baseline" else " (%+.0f%%)" % change)
+                return (fmt % (row[metric] / unit)) + ("" if config == "baseline" else " (%+.0f%%)" % change)
 
-            index = os.path.join(results, "%s.%s.index.json" % (dataset, config))
-            build = json.load(open(index))["index_seconds"] if os.path.exists(index) else 0.0
+            indexes = [os.path.join(results, "%s.%s.index.json" % (d, config))
+                       for d in (datasets if dataset == "ALL" else [dataset])]
+            build = sum(json.load(open(index))["index_seconds"] for index in indexes if os.path.exists(index))
             row["overhead"] = build + row["lookup_seconds"] + row["content_seconds"]
             lines.append("| %s | %s | %d | %.1f%% | %d (%d) | %s | %s | %s | %s | %.2f |" % (
                 dataset, config, row["tasks"], 100.0 * row["passed"] / row["tasks"], row["reused"],
-                row["wrong_reuse"], cell("model_requests"), cell("tool_calls"), cell("input_tokens"),
+                row["wrong_reuse"], cell("model_requests"), cell("tool_calls"), cell("input_tokens", "%.2fM", 1e6),
                 cell("seconds", "%.0f"), row["overhead"]))
     return "\n".join(lines), table
+
+
+def content_table(results, datasets):
+    """Markdown: runs with folding against runs without, on the tasks the agent ran in all four.
+
+    Each such task has two runs without folding (baseline, task) and two with it
+    (content, both), which gives a paired comparison and a measure of run-to-run noise:
+    the two runs without folding are the same agent on the same task.
+    """
+    lines = ["| dataset | tasks | tokens: task vs baseline | tokens: folded vs plain | passed: plain | passed: folded "
+             "| outputs folded | chars saved | runs with a fold, passed: plain vs folded |",
+             "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for dataset in datasets:
+        runs = {config: run.read_records(os.path.join(results, "%s.%s.jsonl" % (dataset, config)))
+                for config in CONFIGS}
+        if not all(runs.values()):
+            continue
+        tids = [t for t in runs["baseline"] if not runs["task"][t]["reused"] and not runs["both"][t]["reused"]]
+        total = lambda configs, field: sum(runs[c][t][field] for c in configs for t in tids)
+        layer = lambda field: sum(runs[c][t]["content"][field] for c in ("content", "both") for t in tids)
+        pairs = [(runs[plain][t], runs[folded][t]) for plain, folded in (("baseline", "content"), ("task", "both"))
+                 for t in tids if runs[folded][t]["content"]["folded"]]
+        lines.append("| %s | %d | %+.0f%% | %+.0f%% | %d/%d | %d/%d | %d/%d | %.1f%% | %d vs %d of %d |" % (
+            dataset, len(tids),
+            100.0 * (total(["task"], "input_tokens") / total(["baseline"], "input_tokens") - 1),
+            100.0 * (total(["content", "both"], "input_tokens") / total(["baseline", "task"], "input_tokens") - 1),
+            total(["baseline", "task"], "passed"), 2 * len(tids), total(["content", "both"], "passed"), 2 * len(tids),
+            layer("folded"), layer("outputs"), 100.0 * (1 - layer("chars_out") / layer("chars_in")),
+            sum(p["passed"] for p, _ in pairs), sum(f["passed"] for _, f in pairs), len(pairs)))
+    return "\n".join(lines)
 
 
 def grade(dataset_dir, tid, answer):
@@ -210,23 +241,31 @@ def figures(table, sweep_rows, datasets, out_dir, results):
         fig.tight_layout()
         fig.savefig(os.path.join(out_dir, "estimate_vs_exact.png"), dpi=160)
 
-    # 5. The similarity threshold: tasks reused and wrong answers reused.
+    # 5. The similarity threshold: tasks reused and wrong answers reused; the dashed
+    #    line is the threshold the policy derived from the history.
     swept = [d for d in datasets if any(r["dataset"] == d for r in sweep_rows)]
     if swept:
-        fig, axes = plt.subplots(2, len(swept), figsize=(3.1 * len(swept), 5.2), sharex=True, squeeze=False)
-        for column, dataset in enumerate(swept):
+        columns = 4
+        blocks = -(-len(swept) // columns)
+        fig, axes = plt.subplots(2 * blocks, columns, figsize=(3.3 * columns, 4.4 * blocks), sharex=True, squeeze=False)
+        for position, dataset in enumerate(swept):
+            upper, lower = axes[2 * (position // columns)][position % columns], axes[2 * (position // columns) + 1][position % columns]
             for variant in VARIANTS:
                 rows = [r for r in sweep_rows if r["dataset"] == dataset and r["variant"] == variant]
-                axes[0][column].plot([r["threshold"] for r in rows], [r["reused"] for r in rows], label=variant)
-                axes[1][column].plot([r["threshold"] for r in rows], [r["wrong_reuse"] for r in rows], label=variant)
-            axes[0][column].set_title(dataset)
-            axes[1][column].set_xlabel("similarity threshold")
-        axes[0][0].set_ylabel("tasks reused")
-        axes[1][0].set_ylabel("wrong answers reused")
+                upper.plot([r["threshold"] for r in rows], [r["reused"] for r in rows], label=variant)
+                lower.plot([r["threshold"] for r in rows], [r["wrong_reuse"] for r in rows], label=variant)
+            index = os.path.join(results, "%s.task.index.json" % dataset)
+            if os.path.exists(index):
+                for axis in (upper, lower):
+                    axis.axvline(json.load(open(index))["threshold"], color="#7f7f7f", linewidth=1, linestyle="--")
+            upper.set_title(dataset)
+            lower.set_xlabel("similarity threshold")
+            if position % columns == 0:
+                upper.set_ylabel("tasks reused")
+                lower.set_ylabel("wrong answers reused")
         axes[0][0].legend(frameon=False, fontsize=7)
         fig.tight_layout()
         fig.savefig(os.path.join(out_dir, "threshold.png"), dpi=160)
-
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
@@ -250,6 +289,10 @@ def main(argv=None):
     with open(os.path.join(args.results, "folding.md"), "w", encoding="utf-8") as handle:
         handle.write(folds + "\n")
     print(folds)
+    paired = content_table(args.results, args.datasets)
+    with open(os.path.join(args.results, "content_effect.md"), "w", encoding="utf-8") as handle:
+        handle.write(paired + "\n")
+    print(paired)
     figures(table, sweep_rows, args.datasets, args.figures, args.results)
 
 

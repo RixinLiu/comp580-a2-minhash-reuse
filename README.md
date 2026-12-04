@@ -9,7 +9,9 @@ Three files hold the implementation; everything else runs or measures them.
 | `content.py` | Content-level reuse: replaces a tool output that repeats an earlier one with a reference and an exact line diff. |
 | `run.py` | Runs the Spartacus agent on the datasets in the four configurations and records per-task metrics. |
 | `analyze.py` | Builds the tables and figures in the report from those records, including the threshold sweep. |
+| `reading.py` | Controlled comparison of full and folded text: the model answers each `revisions` task from fixed reading. |
 | `test_reuse.py` | Model-free checks of the three files above. |
+| `vertex.py` | Optional launcher: the same `run.py`, with the model reached through Vertex AI instead of an API key. |
 
 The assignment repository and the Spartacus harness are git submodules under `vendor/`, pinned to
 the commits the experiments used. Neither is modified.
@@ -33,10 +35,27 @@ library; `analyze.py` needs `matplotlib` for the figures.
 python3 run.py --datasets tickets bugs docs citations hosts configs code revisions \
                --configs baseline task content both
 
+# the fixed-reading comparison of full and folded text (160 model requests)
+python3 reading.py
+
 # tables, threshold sweep and figures
 python3 analyze.py --sweep
+
+# the report
+report/build.sh
 ```
 
+The records in `results/` were produced through Vertex AI, with the same arguments:
+
+```sh
+gcloud auth login
+python3 vertex.py <gcp-project>        # then any run.py arguments
+```
+
+`vertex.py` changes where the harness's requests are sent and how they are authenticated, and puts
+the results of one turn's tool calls into one turn, which Vertex AI requires. It edits no file.
+
+`results/` holds the records of the reported runs; delete it to start from nothing.
 `run.py` writes one JSON line per task to `results/<dataset>.<config>.jsonl` and resumes from those
 files, so an interrupted run continues where it stopped. The key can also be put in a `.env` file
 beside `run.py`; if only `OPENROUTER_API_KEY` is set, the same model is called through OpenRouter

@@ -1,0 +1,5042 @@
+[
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.0,
+  "tasks": 70,
+  "reused": 33,
+  "wrong_reuse": 16,
+  "passed": 52,
+  "input_tokens": 2851570
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.05,
+  "tasks": 70,
+  "reused": 33,
+  "wrong_reuse": 16,
+  "passed": 52,
+  "input_tokens": 2851570
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.1,
+  "tasks": 70,
+  "reused": 34,
+  "wrong_reuse": 17,
+  "passed": 51,
+  "input_tokens": 2800501
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.15,
+  "tasks": 70,
+  "reused": 35,
+  "wrong_reuse": 16,
+  "passed": 52,
+  "input_tokens": 2680381
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.2,
+  "tasks": 70,
+  "reused": 34,
+  "wrong_reuse": 12,
+  "passed": 56,
+  "input_tokens": 2785663
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.25,
+  "tasks": 70,
+  "reused": 28,
+  "wrong_reuse": 9,
+  "passed": 59,
+  "input_tokens": 3179066
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.3,
+  "tasks": 70,
+  "reused": 28,
+  "wrong_reuse": 9,
+  "passed": 59,
+  "input_tokens": 3115031
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.35,
+  "tasks": 70,
+  "reused": 27,
+  "wrong_reuse": 9,
+  "passed": 59,
+  "input_tokens": 3469732
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.4,
+  "tasks": 70,
+  "reused": 27,
+  "wrong_reuse": 9,
+  "passed": 59,
+  "input_tokens": 3469732
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.45,
+  "tasks": 70,
+  "reused": 27,
+  "wrong_reuse": 9,
+  "passed": 59,
+  "input_tokens": 3469732
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.5,
+  "tasks": 70,
+  "reused": 27,
+  "wrong_reuse": 8,
+  "passed": 60,
+  "input_tokens": 3446788
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.55,
+  "tasks": 70,
+  "reused": 20,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4165349
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.6,
+  "tasks": 70,
+  "reused": 20,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4165349
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.65,
+  "tasks": 70,
+  "reused": 20,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4165349
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.7,
+  "tasks": 70,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4430495
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.75,
+  "tasks": 70,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4535809
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.8,
+  "tasks": 70,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4937556
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.85,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.9,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.95,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + exact Jaccard",
+  "threshold": 1.0,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.0,
+  "tasks": 70,
+  "reused": 33,
+  "wrong_reuse": 16,
+  "passed": 52,
+  "input_tokens": 2851570
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.05,
+  "tasks": 70,
+  "reused": 33,
+  "wrong_reuse": 16,
+  "passed": 52,
+  "input_tokens": 2851570
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.1,
+  "tasks": 70,
+  "reused": 33,
+  "wrong_reuse": 16,
+  "passed": 52,
+  "input_tokens": 2851570
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.15,
+  "tasks": 70,
+  "reused": 37,
+  "wrong_reuse": 16,
+  "passed": 52,
+  "input_tokens": 2606436
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.2,
+  "tasks": 70,
+  "reused": 33,
+  "wrong_reuse": 10,
+  "passed": 58,
+  "input_tokens": 3065531
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.25,
+  "tasks": 70,
+  "reused": 32,
+  "wrong_reuse": 10,
+  "passed": 58,
+  "input_tokens": 3021893
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.3,
+  "tasks": 70,
+  "reused": 27,
+  "wrong_reuse": 9,
+  "passed": 59,
+  "input_tokens": 3228052
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.35,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 9,
+  "passed": 59,
+  "input_tokens": 3484798
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.4,
+  "tasks": 70,
+  "reused": 27,
+  "wrong_reuse": 9,
+  "passed": 59,
+  "input_tokens": 3469732
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.45,
+  "tasks": 70,
+  "reused": 27,
+  "wrong_reuse": 9,
+  "passed": 59,
+  "input_tokens": 3469732
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.5,
+  "tasks": 70,
+  "reused": 27,
+  "wrong_reuse": 8,
+  "passed": 60,
+  "input_tokens": 3446788
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.55,
+  "tasks": 70,
+  "reused": 23,
+  "wrong_reuse": 3,
+  "passed": 65,
+  "input_tokens": 3853906
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.6,
+  "tasks": 70,
+  "reused": 20,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4165349
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.65,
+  "tasks": 70,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4302408
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.7,
+  "tasks": 70,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4302408
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.75,
+  "tasks": 70,
+  "reused": 17,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4415429
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.8,
+  "tasks": 70,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4572247
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.85,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.9,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.95,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "fields + MinHash estimate",
+  "threshold": 1.0,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.0,
+  "tasks": 70,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 5811642
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.05,
+  "tasks": 70,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 5811642
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.1,
+  "tasks": 70,
+  "reused": 2,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 5710776
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.15,
+  "tasks": 70,
+  "reused": 10,
+  "wrong_reuse": 2,
+  "passed": 66,
+  "input_tokens": 5270782
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.2,
+  "tasks": 70,
+  "reused": 34,
+  "wrong_reuse": 12,
+  "passed": 58,
+  "input_tokens": 2616017
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.25,
+  "tasks": 70,
+  "reused": 34,
+  "wrong_reuse": 14,
+  "passed": 56,
+  "input_tokens": 2915678
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.3,
+  "tasks": 70,
+  "reused": 32,
+  "wrong_reuse": 13,
+  "passed": 55,
+  "input_tokens": 2515404
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.35,
+  "tasks": 70,
+  "reused": 31,
+  "wrong_reuse": 15,
+  "passed": 53,
+  "input_tokens": 2639622
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.4,
+  "tasks": 70,
+  "reused": 29,
+  "wrong_reuse": 15,
+  "passed": 53,
+  "input_tokens": 2885688
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.45,
+  "tasks": 70,
+  "reused": 29,
+  "wrong_reuse": 15,
+  "passed": 53,
+  "input_tokens": 2885688
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.5,
+  "tasks": 70,
+  "reused": 29,
+  "wrong_reuse": 14,
+  "passed": 54,
+  "input_tokens": 2862744
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.55,
+  "tasks": 70,
+  "reused": 23,
+  "wrong_reuse": 7,
+  "passed": 61,
+  "input_tokens": 3448286
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.6,
+  "tasks": 70,
+  "reused": 23,
+  "wrong_reuse": 7,
+  "passed": 61,
+  "input_tokens": 3448286
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.65,
+  "tasks": 70,
+  "reused": 23,
+  "wrong_reuse": 7,
+  "passed": 61,
+  "input_tokens": 3448286
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.7,
+  "tasks": 70,
+  "reused": 19,
+  "wrong_reuse": 6,
+  "passed": 62,
+  "input_tokens": 4021316
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.75,
+  "tasks": 70,
+  "reused": 17,
+  "wrong_reuse": 6,
+  "passed": 62,
+  "input_tokens": 4126630
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.8,
+  "tasks": 70,
+  "reused": 13,
+  "wrong_reuse": 1,
+  "passed": 67,
+  "input_tokens": 4765114
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.85,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.9,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 0.95,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "tickets",
+  "variant": "similarity only",
+  "threshold": 1.0,
+  "tasks": 70,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 68,
+  "input_tokens": 4973242
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.0,
+  "tasks": 60,
+  "reused": 28,
+  "wrong_reuse": 6,
+  "passed": 45,
+  "input_tokens": 9725050
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.05,
+  "tasks": 60,
+  "reused": 28,
+  "wrong_reuse": 6,
+  "passed": 45,
+  "input_tokens": 9725050
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.1,
+  "tasks": 60,
+  "reused": 28,
+  "wrong_reuse": 6,
+  "passed": 45,
+  "input_tokens": 9725050
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.15,
+  "tasks": 60,
+  "reused": 28,
+  "wrong_reuse": 6,
+  "passed": 45,
+  "input_tokens": 9725050
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.2,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 2,
+  "passed": 48,
+  "input_tokens": 11219490
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.25,
+  "tasks": 60,
+  "reused": 22,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 11841722
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.3,
+  "tasks": 60,
+  "reused": 20,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 12662016
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.35,
+  "tasks": 60,
+  "reused": 17,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13237861
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.4,
+  "tasks": 60,
+  "reused": 17,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13237861
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.45,
+  "tasks": 60,
+  "reused": 17,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13237861
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.5,
+  "tasks": 60,
+  "reused": 17,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13237861
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.55,
+  "tasks": 60,
+  "reused": 17,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13237861
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.6,
+  "tasks": 60,
+  "reused": 17,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13237861
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.65,
+  "tasks": 60,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13519577
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.7,
+  "tasks": 60,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 14498191
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.75,
+  "tasks": 60,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 14800247
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.8,
+  "tasks": 60,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 14800247
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.85,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 48,
+  "input_tokens": 17908488
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.9,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 48,
+  "input_tokens": 17908488
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.95,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 48,
+  "input_tokens": 17908488
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 1.0,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 48,
+  "input_tokens": 17908488
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.0,
+  "tasks": 60,
+  "reused": 28,
+  "wrong_reuse": 6,
+  "passed": 45,
+  "input_tokens": 9725050
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.05,
+  "tasks": 60,
+  "reused": 28,
+  "wrong_reuse": 6,
+  "passed": 45,
+  "input_tokens": 9725050
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.1,
+  "tasks": 60,
+  "reused": 28,
+  "wrong_reuse": 6,
+  "passed": 45,
+  "input_tokens": 9725050
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.15,
+  "tasks": 60,
+  "reused": 28,
+  "wrong_reuse": 6,
+  "passed": 45,
+  "input_tokens": 9725050
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.2,
+  "tasks": 60,
+  "reused": 25,
+  "wrong_reuse": 4,
+  "passed": 46,
+  "input_tokens": 10302074
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.25,
+  "tasks": 60,
+  "reused": 22,
+  "wrong_reuse": 1,
+  "passed": 49,
+  "input_tokens": 12060585
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.3,
+  "tasks": 60,
+  "reused": 20,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 12662016
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.35,
+  "tasks": 60,
+  "reused": 20,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 12662016
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.4,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 12883761
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.45,
+  "tasks": 60,
+  "reused": 17,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13237861
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.5,
+  "tasks": 60,
+  "reused": 17,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13237861
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.55,
+  "tasks": 60,
+  "reused": 17,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13237861
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.6,
+  "tasks": 60,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13519577
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.65,
+  "tasks": 60,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 13519577
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.7,
+  "tasks": 60,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 14532480
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.75,
+  "tasks": 60,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 14800247
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.8,
+  "tasks": 60,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 50,
+  "input_tokens": 14800247
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.85,
+  "tasks": 60,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 49,
+  "input_tokens": 16353569
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.9,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 48,
+  "input_tokens": 17908488
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.95,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 48,
+  "input_tokens": 17908488
+ },
+ {
+  "dataset": "bugs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 1.0,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 48,
+  "input_tokens": 17908488
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.0,
+  "tasks": 60,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 46,
+  "input_tokens": 21283635
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.05,
+  "tasks": 60,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 46,
+  "input_tokens": 21283635
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.1,
+  "tasks": 60,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 46,
+  "input_tokens": 21283635
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.15,
+  "tasks": 60,
+  "reused": 2,
+  "wrong_reuse": 0,
+  "passed": 47,
+  "input_tokens": 19541023
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.2,
+  "tasks": 60,
+  "reused": 19,
+  "wrong_reuse": 8,
+  "passed": 44,
+  "input_tokens": 10470505
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.25,
+  "tasks": 60,
+  "reused": 36,
+  "wrong_reuse": 15,
+  "passed": 41,
+  "input_tokens": 5808364
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.3,
+  "tasks": 60,
+  "reused": 27,
+  "wrong_reuse": 10,
+  "passed": 44,
+  "input_tokens": 10737637
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.35,
+  "tasks": 60,
+  "reused": 22,
+  "wrong_reuse": 8,
+  "passed": 46,
+  "input_tokens": 11430266
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.4,
+  "tasks": 60,
+  "reused": 23,
+  "wrong_reuse": 9,
+  "passed": 45,
+  "input_tokens": 11038986
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.45,
+  "tasks": 60,
+  "reused": 21,
+  "wrong_reuse": 8,
+  "passed": 46,
+  "input_tokens": 12152612
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.5,
+  "tasks": 60,
+  "reused": 21,
+  "wrong_reuse": 7,
+  "passed": 46,
+  "input_tokens": 12629993
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.55,
+  "tasks": 60,
+  "reused": 21,
+  "wrong_reuse": 7,
+  "passed": 46,
+  "input_tokens": 12629993
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.6,
+  "tasks": 60,
+  "reused": 21,
+  "wrong_reuse": 7,
+  "passed": 46,
+  "input_tokens": 12629993
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.65,
+  "tasks": 60,
+  "reused": 20,
+  "wrong_reuse": 7,
+  "passed": 46,
+  "input_tokens": 12911709
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.7,
+  "tasks": 60,
+  "reused": 22,
+  "wrong_reuse": 7,
+  "passed": 46,
+  "input_tokens": 13534036
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.75,
+  "tasks": 60,
+  "reused": 20,
+  "wrong_reuse": 7,
+  "passed": 46,
+  "input_tokens": 13836092
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.8,
+  "tasks": 60,
+  "reused": 16,
+  "wrong_reuse": 3,
+  "passed": 49,
+  "input_tokens": 14474449
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.85,
+  "tasks": 60,
+  "reused": 12,
+  "wrong_reuse": 2,
+  "passed": 47,
+  "input_tokens": 17728342
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.9,
+  "tasks": 60,
+  "reused": 11,
+  "wrong_reuse": 1,
+  "passed": 48,
+  "input_tokens": 17754826
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 0.95,
+  "tasks": 60,
+  "reused": 11,
+  "wrong_reuse": 1,
+  "passed": 48,
+  "input_tokens": 17754826
+ },
+ {
+  "dataset": "bugs",
+  "variant": "similarity only",
+  "threshold": 1.0,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 48,
+  "input_tokens": 17908488
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.0,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.05,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.1,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.15,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.2,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.25,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.3,
+  "tasks": 60,
+  "reused": 21,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3580995
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.35,
+  "tasks": 60,
+  "reused": 19,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3639641
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.4,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.45,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.5,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.55,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.6,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.65,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.7,
+  "tasks": 60,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4202969
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.75,
+  "tasks": 60,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4334803
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.8,
+  "tasks": 60,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4334803
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.85,
+  "tasks": 60,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4458208
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.9,
+  "tasks": 60,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4458208
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.95,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4802608
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 1.0,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4802608
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.0,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.05,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.1,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.15,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.2,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3334357
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.25,
+  "tasks": 60,
+  "reused": 23,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3360068
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.3,
+  "tasks": 60,
+  "reused": 22,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3454659
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.35,
+  "tasks": 60,
+  "reused": 19,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3639641
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.4,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.45,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.5,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.55,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.6,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.65,
+  "tasks": 60,
+  "reused": 18,
+  "wrong_reuse": 0,
+  "passed": 57,
+  "input_tokens": 3734191
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.7,
+  "tasks": 60,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4079240
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.75,
+  "tasks": 60,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4202969
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.8,
+  "tasks": 60,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4334803
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.85,
+  "tasks": 60,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4458208
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.9,
+  "tasks": 60,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4458208
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.95,
+  "tasks": 60,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4676390
+ },
+ {
+  "dataset": "docs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 1.0,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4802608
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.0,
+  "tasks": 60,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 5515187
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.05,
+  "tasks": 60,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 5515187
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.1,
+  "tasks": 60,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 5515187
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.15,
+  "tasks": 60,
+  "reused": 3,
+  "wrong_reuse": 2,
+  "passed": 54,
+  "input_tokens": 5321065
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.2,
+  "tasks": 60,
+  "reused": 8,
+  "wrong_reuse": 3,
+  "passed": 53,
+  "input_tokens": 4978066
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.25,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 10,
+  "passed": 48,
+  "input_tokens": 2918868
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.3,
+  "tasks": 60,
+  "reused": 26,
+  "wrong_reuse": 11,
+  "passed": 47,
+  "input_tokens": 2886183
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.35,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 9,
+  "passed": 49,
+  "input_tokens": 2904929
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.4,
+  "tasks": 60,
+  "reused": 25,
+  "wrong_reuse": 11,
+  "passed": 48,
+  "input_tokens": 2778949
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.45,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 10,
+  "passed": 49,
+  "input_tokens": 2819940
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.5,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 10,
+  "passed": 49,
+  "input_tokens": 2819940
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.55,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 10,
+  "passed": 49,
+  "input_tokens": 2819940
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.6,
+  "tasks": 60,
+  "reused": 24,
+  "wrong_reuse": 10,
+  "passed": 49,
+  "input_tokens": 2819940
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.65,
+  "tasks": 60,
+  "reused": 25,
+  "wrong_reuse": 10,
+  "passed": 49,
+  "input_tokens": 2719929
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.7,
+  "tasks": 60,
+  "reused": 22,
+  "wrong_reuse": 10,
+  "passed": 48,
+  "input_tokens": 3188707
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.75,
+  "tasks": 60,
+  "reused": 21,
+  "wrong_reuse": 10,
+  "passed": 48,
+  "input_tokens": 3320541
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.8,
+  "tasks": 60,
+  "reused": 21,
+  "wrong_reuse": 10,
+  "passed": 48,
+  "input_tokens": 3320541
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.85,
+  "tasks": 60,
+  "reused": 20,
+  "wrong_reuse": 9,
+  "passed": 49,
+  "input_tokens": 3349194
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.9,
+  "tasks": 60,
+  "reused": 17,
+  "wrong_reuse": 4,
+  "passed": 53,
+  "input_tokens": 3974361
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 0.95,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4802608
+ },
+ {
+  "dataset": "docs",
+  "variant": "similarity only",
+  "threshold": 1.0,
+  "tasks": 60,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 56,
+  "input_tokens": 4802608
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.0,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.05,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.1,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.15,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.2,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.25,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.3,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.35,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.4,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.45,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.5,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.55,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.6,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.65,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.7,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.75,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.8,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.85,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.9,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.95,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + exact Jaccard",
+  "threshold": 1.0,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.0,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.05,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.1,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.15,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.2,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.25,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.3,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.35,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.4,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.45,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.5,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.55,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.6,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.65,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.7,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.75,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.8,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.85,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.9,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.95,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "fields + MinHash estimate",
+  "threshold": 1.0,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.0,
+  "tasks": 70,
+  "reused": 14,
+  "wrong_reuse": 8,
+  "passed": 58,
+  "input_tokens": 6816097
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.05,
+  "tasks": 70,
+  "reused": 19,
+  "wrong_reuse": 10,
+  "passed": 57,
+  "input_tokens": 6342716
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.1,
+  "tasks": 70,
+  "reused": 22,
+  "wrong_reuse": 11,
+  "passed": 57,
+  "input_tokens": 5649403
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.15,
+  "tasks": 70,
+  "reused": 23,
+  "wrong_reuse": 12,
+  "passed": 56,
+  "input_tokens": 5570511
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.2,
+  "tasks": 70,
+  "reused": 23,
+  "wrong_reuse": 12,
+  "passed": 56,
+  "input_tokens": 5570511
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.25,
+  "tasks": 70,
+  "reused": 24,
+  "wrong_reuse": 13,
+  "passed": 55,
+  "input_tokens": 5478474
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.3,
+  "tasks": 70,
+  "reused": 24,
+  "wrong_reuse": 13,
+  "passed": 56,
+  "input_tokens": 5230137
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.35,
+  "tasks": 70,
+  "reused": 22,
+  "wrong_reuse": 10,
+  "passed": 59,
+  "input_tokens": 5168466
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.4,
+  "tasks": 70,
+  "reused": 25,
+  "wrong_reuse": 11,
+  "passed": 58,
+  "input_tokens": 5022691
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.45,
+  "tasks": 70,
+  "reused": 30,
+  "wrong_reuse": 11,
+  "passed": 58,
+  "input_tokens": 4607252
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.5,
+  "tasks": 70,
+  "reused": 33,
+  "wrong_reuse": 12,
+  "passed": 57,
+  "input_tokens": 4039162
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.55,
+  "tasks": 70,
+  "reused": 37,
+  "wrong_reuse": 16,
+  "passed": 53,
+  "input_tokens": 3098336
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.6,
+  "tasks": 70,
+  "reused": 40,
+  "wrong_reuse": 19,
+  "passed": 50,
+  "input_tokens": 2777351
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.65,
+  "tasks": 70,
+  "reused": 37,
+  "wrong_reuse": 15,
+  "passed": 53,
+  "input_tokens": 3568112
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.7,
+  "tasks": 70,
+  "reused": 38,
+  "wrong_reuse": 15,
+  "passed": 53,
+  "input_tokens": 3440723
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.75,
+  "tasks": 70,
+  "reused": 33,
+  "wrong_reuse": 6,
+  "passed": 60,
+  "input_tokens": 4193842
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.8,
+  "tasks": 70,
+  "reused": 32,
+  "wrong_reuse": 5,
+  "passed": 61,
+  "input_tokens": 4198667
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.85,
+  "tasks": 70,
+  "reused": 29,
+  "wrong_reuse": 3,
+  "passed": 63,
+  "input_tokens": 4522417
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.9,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 0.95,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "citations",
+  "variant": "similarity only",
+  "threshold": 1.0,
+  "tasks": 70,
+  "reused": 26,
+  "wrong_reuse": 0,
+  "passed": 66,
+  "input_tokens": 4686153
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1039578
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1039578
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1039578
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1062861
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1062861
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1088570
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1183942
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1273587
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1374963
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1447855
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1447855
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + exact Jaccard",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1447855
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1039578
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1039578
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1039578
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1039578
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1062861
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1081211
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1106920
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1183942
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1273587
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1374963
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1374963
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1447855
+ },
+ {
+  "dataset": "hosts",
+  "variant": "fields + MinHash estimate",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1447855
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 1,
+  "wrong_reuse": 1,
+  "passed": 39,
+  "input_tokens": 1769060
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 1,
+  "wrong_reuse": 1,
+  "passed": 39,
+  "input_tokens": 1769060
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 2,
+  "wrong_reuse": 2,
+  "passed": 38,
+  "input_tokens": 1743875
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 1,
+  "wrong_reuse": 1,
+  "passed": 39,
+  "input_tokens": 1777381
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 2,
+  "wrong_reuse": 2,
+  "passed": 38,
+  "input_tokens": 1718020
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 5,
+  "wrong_reuse": 5,
+  "passed": 35,
+  "input_tokens": 1556504
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 9,
+  "passed": 31,
+  "input_tokens": 1403626
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 17,
+  "wrong_reuse": 13,
+  "passed": 27,
+  "input_tokens": 1130083
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 11,
+  "passed": 29,
+  "input_tokens": 1050830
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 23,
+  "wrong_reuse": 15,
+  "passed": 25,
+  "input_tokens": 601947
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 20,
+  "wrong_reuse": 12,
+  "passed": 28,
+  "input_tokens": 813266
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 20,
+  "wrong_reuse": 11,
+  "passed": 29,
+  "input_tokens": 695033
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 19,
+  "wrong_reuse": 9,
+  "passed": 31,
+  "input_tokens": 740291
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 6,
+  "passed": 34,
+  "input_tokens": 949168
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 6,
+  "passed": 34,
+  "input_tokens": 949168
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 6,
+  "passed": 34,
+  "input_tokens": 1026190
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 5,
+  "passed": 35,
+  "input_tokens": 1133576
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 2,
+  "passed": 38,
+  "input_tokens": 1325310
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 2,
+  "passed": 38,
+  "input_tokens": 1398202
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1447855
+ },
+ {
+  "dataset": "hosts",
+  "variant": "similarity only",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1447855
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1658690
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1658690
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1658690
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1658690
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1682450
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1749683
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1773546
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1773546
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1833081
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1833081
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1849227
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1849227
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1911768
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1911768
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1911768
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1959762
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1979914
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1979914
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1979914
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 2146858
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + exact Jaccard",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 2146858
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1658690
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1658690
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1658690
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1658690
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1682450
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1749683
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1833081
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1833081
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1849227
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1849227
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1849227
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1849227
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1911768
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1911768
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1911768
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1911768
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1979914
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1979914
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1979914
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 2146858
+ },
+ {
+  "dataset": "configs",
+  "variant": "fields + MinHash estimate",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 2146858
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 1,
+  "wrong_reuse": 1,
+  "passed": 38,
+  "input_tokens": 2400454
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 2,
+  "wrong_reuse": 2,
+  "passed": 37,
+  "input_tokens": 2370594
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 2,
+  "wrong_reuse": 2,
+  "passed": 37,
+  "input_tokens": 2370594
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 4,
+  "wrong_reuse": 3,
+  "passed": 36,
+  "input_tokens": 2295061
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 5,
+  "passed": 34,
+  "input_tokens": 2174965
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 4,
+  "passed": 35,
+  "input_tokens": 2070825
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 18,
+  "wrong_reuse": 7,
+  "passed": 32,
+  "input_tokens": 1716325
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 22,
+  "wrong_reuse": 10,
+  "passed": 29,
+  "input_tokens": 1347958
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 19,
+  "wrong_reuse": 9,
+  "passed": 30,
+  "input_tokens": 1438544
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 18,
+  "wrong_reuse": 8,
+  "passed": 31,
+  "input_tokens": 1510589
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 17,
+  "wrong_reuse": 9,
+  "passed": 30,
+  "input_tokens": 1478916
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 18,
+  "wrong_reuse": 9,
+  "passed": 30,
+  "input_tokens": 1321405
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 17,
+  "wrong_reuse": 9,
+  "passed": 30,
+  "input_tokens": 1395305
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 17,
+  "wrong_reuse": 9,
+  "passed": 30,
+  "input_tokens": 1367695
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 6,
+  "passed": 34,
+  "input_tokens": 1437365
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 5,
+  "passed": 34,
+  "input_tokens": 1468444
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 2,
+  "passed": 37,
+  "input_tokens": 1679030
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 1,
+  "passed": 38,
+  "input_tokens": 1826178
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 1979914
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 2146858
+ },
+ {
+  "dataset": "configs",
+  "variant": "similarity only",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 39,
+  "input_tokens": 2146858
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1554440
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1554440
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1710612
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1710612
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1731149
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1797609
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1797609
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1818244
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1818244
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1872873
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1872873
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1996335
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1996335
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + exact Jaccard",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1996335
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1554440
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1554440
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1554440
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1731149
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1731149
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1731149
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1751892
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1797609
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1797609
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1797609
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1818244
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1818244
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1872873
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1996335
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1996335
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1996335
+ },
+ {
+  "dataset": "code",
+  "variant": "fields + MinHash estimate",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1996335
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 2476493
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 2476493
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 2476493
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 0,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 2476493
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 4,
+  "wrong_reuse": 4,
+  "passed": 36,
+  "input_tokens": 2387932
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 5,
+  "wrong_reuse": 5,
+  "passed": 35,
+  "input_tokens": 2365473
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 10,
+  "passed": 30,
+  "input_tokens": 1877255
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 11,
+  "passed": 29,
+  "input_tokens": 1736678
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 17,
+  "wrong_reuse": 15,
+  "passed": 25,
+  "input_tokens": 1439105
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 18,
+  "wrong_reuse": 11,
+  "passed": 29,
+  "input_tokens": 1355762
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 18,
+  "wrong_reuse": 10,
+  "passed": 30,
+  "input_tokens": 1355115
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 20,
+  "wrong_reuse": 11,
+  "passed": 29,
+  "input_tokens": 1303444
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 18,
+  "wrong_reuse": 10,
+  "passed": 30,
+  "input_tokens": 1427424
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 19,
+  "wrong_reuse": 9,
+  "passed": 31,
+  "input_tokens": 1226990
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 17,
+  "wrong_reuse": 7,
+  "passed": 33,
+  "input_tokens": 1292023
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 6,
+  "passed": 34,
+  "input_tokens": 1307921
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 5,
+  "passed": 35,
+  "input_tokens": 1454667
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 2,
+  "passed": 38,
+  "input_tokens": 1650126
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 2,
+  "passed": 38,
+  "input_tokens": 1773588
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1996335
+ },
+ {
+  "dataset": "code",
+  "variant": "similarity only",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 0,
+  "passed": 40,
+  "input_tokens": 1996335
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3310728
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3310728
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3310728
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3663487
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3663487
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3749414
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3749414
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3749414
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3883227
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3931816
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4075604
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4075604
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 6,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4282967
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 6,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4282967
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + exact Jaccard",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 6,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4282967
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3310728
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3310728
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 14,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3310728
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3441593
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3506054
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3749414
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3749414
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 11,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3749414
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 10,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3883227
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 3931816
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 8,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4075604
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 6,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4282967
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 6,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4282967
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 6,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4282967
+ },
+ {
+  "dataset": "revisions",
+  "variant": "fields + MinHash estimate",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 6,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4282967
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.0,
+  "tasks": 40,
+  "reused": 1,
+  "wrong_reuse": 1,
+  "passed": 37,
+  "input_tokens": 4621620
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.05,
+  "tasks": 40,
+  "reused": 3,
+  "wrong_reuse": 3,
+  "passed": 35,
+  "input_tokens": 4365695
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.1,
+  "tasks": 40,
+  "reused": 3,
+  "wrong_reuse": 3,
+  "passed": 35,
+  "input_tokens": 4365695
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.15,
+  "tasks": 40,
+  "reused": 4,
+  "wrong_reuse": 4,
+  "passed": 34,
+  "input_tokens": 4143801
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.2,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 7,
+  "passed": 31,
+  "input_tokens": 3425745
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.25,
+  "tasks": 40,
+  "reused": 13,
+  "wrong_reuse": 6,
+  "passed": 31,
+  "input_tokens": 3101281
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.3,
+  "tasks": 40,
+  "reused": 12,
+  "wrong_reuse": 4,
+  "passed": 33,
+  "input_tokens": 3366625
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.35,
+  "tasks": 40,
+  "reused": 19,
+  "wrong_reuse": 10,
+  "passed": 29,
+  "input_tokens": 2523743
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.4,
+  "tasks": 40,
+  "reused": 21,
+  "wrong_reuse": 10,
+  "passed": 29,
+  "input_tokens": 2216288
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.45,
+  "tasks": 40,
+  "reused": 21,
+  "wrong_reuse": 9,
+  "passed": 28,
+  "input_tokens": 2099056
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.5,
+  "tasks": 40,
+  "reused": 20,
+  "wrong_reuse": 8,
+  "passed": 29,
+  "input_tokens": 2401152
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.55,
+  "tasks": 40,
+  "reused": 18,
+  "wrong_reuse": 7,
+  "passed": 30,
+  "input_tokens": 2731080
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.6,
+  "tasks": 40,
+  "reused": 19,
+  "wrong_reuse": 7,
+  "passed": 30,
+  "input_tokens": 2756074
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.65,
+  "tasks": 40,
+  "reused": 17,
+  "wrong_reuse": 6,
+  "passed": 31,
+  "input_tokens": 2980855
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.7,
+  "tasks": 40,
+  "reused": 16,
+  "wrong_reuse": 6,
+  "passed": 31,
+  "input_tokens": 3114668
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.75,
+  "tasks": 40,
+  "reused": 15,
+  "wrong_reuse": 6,
+  "passed": 31,
+  "input_tokens": 3163257
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.8,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 1,
+  "passed": 36,
+  "input_tokens": 3977805
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.85,
+  "tasks": 40,
+  "reused": 9,
+  "wrong_reuse": 1,
+  "passed": 36,
+  "input_tokens": 3977805
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.9,
+  "tasks": 40,
+  "reused": 7,
+  "wrong_reuse": 1,
+  "passed": 36,
+  "input_tokens": 4185168
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 0.95,
+  "tasks": 40,
+  "reused": 6,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4282967
+ },
+ {
+  "dataset": "revisions",
+  "variant": "similarity only",
+  "threshold": 1.0,
+  "tasks": 40,
+  "reused": 6,
+  "wrong_reuse": 0,
+  "passed": 37,
+  "input_tokens": 4282967
+ }
+]

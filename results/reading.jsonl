@@ -1,0 +1,160 @@
+{"tid": "T-73df3b", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v02"}, "passed": false, "prompt_chars": 24960, "input_tokens": 6781}
+{"tid": "T-eeb8ed", "form": "full", "repeat": 0, "kind": "current_value", "answer": {"value": 4}, "passed": true, "prompt_chars": 24616, "input_tokens": 6681}
+{"tid": "T-5e8199", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 22065, "input_tokens": 6037}
+{"tid": "T-e44ab3", "form": "full", "repeat": 0, "kind": "added_requirement", "answer": {"revision": "v05", "requirement": "R9"}, "passed": true, "prompt_chars": 19542, "input_tokens": 5344}
+{"tid": "T-64658e", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 22065, "input_tokens": 6037}
+{"tid": "T-b50c5b", "form": "full", "repeat": 0, "kind": "added_requirement", "answer": {"revision": "v04", "requirement": "R9"}, "passed": true, "prompt_chars": 24675, "input_tokens": 6688}
+{"tid": "T-047a09", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v07"}, "passed": true, "prompt_chars": 20540, "input_tokens": 5494}
+{"tid": "T-2e1d53", "form": "full", "repeat": 0, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 24881, "input_tokens": 6760}
+{"tid": "T-f76e99", "form": "full", "repeat": 0, "kind": "removed_requirement", "answer": {"revision": "v03", "requirement": "R5"}, "passed": true, "prompt_chars": 26920, "input_tokens": 7311}
+{"tid": "T-08fb24", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 19862, "input_tokens": 5378}
+{"tid": "T-7fa883", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 19816, "input_tokens": 5366}
+{"tid": "T-186165", "form": "full", "repeat": 0, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 20456, "input_tokens": 5503}
+{"tid": "T-0fd77c", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 22357, "input_tokens": 6032}
+{"tid": "T-1e7db0", "form": "full", "repeat": 0, "kind": "removed_requirement", "answer": {"revision": "v06", "requirement": "R6"}, "passed": true, "prompt_chars": 20486, "input_tokens": 5552}
+{"tid": "T-0f2880", "form": "full", "repeat": 0, "kind": "current_value", "answer": {"value": 24}, "passed": true, "prompt_chars": 20469, "input_tokens": 5534}
+{"tid": "T-78016b", "form": "full", "repeat": 0, "kind": "removed_requirement", "answer": {"revision": "v05", "requirement": "R8"}, "passed": true, "prompt_chars": 19922, "input_tokens": 5410}
+{"tid": "T-79a96b", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": true, "prompt_chars": 27164, "input_tokens": 7320}
+{"tid": "T-6e6fa1", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 19862, "input_tokens": 5378}
+{"tid": "T-1d2e91", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 24323, "input_tokens": 6645}
+{"tid": "T-3c0fab", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v05"}, "passed": false, "prompt_chars": 19584, "input_tokens": 5356}
+{"tid": "T-881d64", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 20014, "input_tokens": 5420}
+{"tid": "T-7ff8c6", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 3}, "passed": false, "prompt_chars": 20548, "input_tokens": 5517}
+{"tid": "T-559d6c", "form": "full", "repeat": 0, "kind": "removed_requirement", "answer": {"revision": "v08", "requirement": "R4"}, "passed": true, "prompt_chars": 24842, "input_tokens": 6753}
+{"tid": "T-fcce06", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 22069, "input_tokens": 6029}
+{"tid": "T-ad23c0", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v05"}, "passed": true, "prompt_chars": 24357, "input_tokens": 6656}
+{"tid": "T-a7ea12", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 4}, "passed": false, "prompt_chars": 26887, "input_tokens": 7302}
+{"tid": "T-2cacdf", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 26890, "input_tokens": 7313}
+{"tid": "T-e65494", "form": "full", "repeat": 0, "kind": "added_requirement", "answer": {"revision": "v07", "requirement": "R9"}, "passed": true, "prompt_chars": 19810, "input_tokens": 5385}
+{"tid": "T-5be970", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 26918, "input_tokens": 7305}
+{"tid": "T-189ba2", "form": "full", "repeat": 0, "kind": "removed_requirement", "answer": {"revision": "v07", "requirement": "R6"}, "passed": true, "prompt_chars": 24540, "input_tokens": 6687}
+{"tid": "T-7d4d3f", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 20459, "input_tokens": 5491}
+{"tid": "T-c13287", "form": "full", "repeat": 0, "kind": "owner_change", "answer": {"revision": "v04", "owner": "Head of Information Security"}, "passed": true, "prompt_chars": 20521, "input_tokens": 5544}
+{"tid": "T-6ccb52", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 20393, "input_tokens": 5473}
+{"tid": "T-114ecb", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v02"}, "passed": false, "prompt_chars": 20405, "input_tokens": 5477}
+{"tid": "T-d84601", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": true, "prompt_chars": 22521, "input_tokens": 6133}
+{"tid": "T-49bb04", "form": "full", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v09"}, "passed": true, "prompt_chars": 24350, "input_tokens": 6657}
+{"tid": "T-bda07e", "form": "full", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 19845, "input_tokens": 5369}
+{"tid": "T-24d676", "form": "full", "repeat": 0, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 24419, "input_tokens": 6660}
+{"tid": "T-1aa10f", "form": "full", "repeat": 0, "kind": "current_value", "answer": {"value": 6}, "passed": true, "prompt_chars": 20439, "input_tokens": 5541}
+{"tid": "T-ff0cbc", "form": "full", "repeat": 0, "kind": "added_requirement", "answer": {"revision": "v04", "requirement": "R9"}, "passed": true, "prompt_chars": 24676, "input_tokens": 6686}
+{"tid": "T-73df3b", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 17652, "input_tokens": 4908}
+{"tid": "T-eeb8ed", "form": "fold", "repeat": 0, "kind": "current_value", "answer": {"value": 4}, "passed": true, "prompt_chars": 19191, "input_tokens": 5182}
+{"tid": "T-5e8199", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v07"}, "passed": false, "prompt_chars": 14800, "input_tokens": 4171}
+{"tid": "T-e44ab3", "form": "fold", "repeat": 0, "kind": "added_requirement", "answer": {"revision": "v05", "requirement": "R9"}, "passed": true, "prompt_chars": 13659, "input_tokens": 3866}
+{"tid": "T-64658e", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v07"}, "passed": false, "prompt_chars": 14800, "input_tokens": 4171}
+{"tid": "T-b50c5b", "form": "fold", "repeat": 0, "kind": "added_requirement", "answer": {"revision": "v04", "requirement": "R9"}, "passed": true, "prompt_chars": 19250, "input_tokens": 5189}
+{"tid": "T-047a09", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v02"}, "passed": false, "prompt_chars": 13388, "input_tokens": 3705}
+{"tid": "T-2e1d53", "form": "fold", "repeat": 0, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 17573, "input_tokens": 4887}
+{"tid": "T-f76e99", "form": "fold", "repeat": 0, "kind": "removed_requirement", "answer": {"revision": "v08", "requirement": "R5"}, "passed": false, "prompt_chars": 17410, "input_tokens": 4962}
+{"tid": "T-08fb24", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 14069, "input_tokens": 3893}
+{"tid": "T-7fa883", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 14023, "input_tokens": 3881}
+{"tid": "T-186165", "form": "fold", "repeat": 0, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 14108, "input_tokens": 3871}
+{"tid": "T-0fd77c", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v06"}, "passed": false, "prompt_chars": 14787, "input_tokens": 4096}
+{"tid": "T-1e7db0", "form": "fold", "repeat": 0, "kind": "removed_requirement", "answer": {"revision": "v06", "requirement": "R6"}, "passed": true, "prompt_chars": 14526, "input_tokens": 4029}
+{"tid": "T-0f2880", "form": "fold", "repeat": 0, "kind": "current_value", "answer": {"value": 12}, "passed": false, "prompt_chars": 13507, "input_tokens": 3773}
+{"tid": "T-78016b", "form": "fold", "repeat": 0, "kind": "removed_requirement", "answer": {"revision": "v05", "requirement": "R8"}, "passed": true, "prompt_chars": 12664, "input_tokens": 3594}
+{"tid": "T-79a96b", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": true, "prompt_chars": 18157, "input_tokens": 5007}
+{"tid": "T-6e6fa1", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 14069, "input_tokens": 3893}
+{"tid": "T-1d2e91", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 15334, "input_tokens": 4348}
+{"tid": "T-3c0fab", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v02"}, "passed": false, "prompt_chars": 13701, "input_tokens": 3878}
+{"tid": "T-881d64", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 12756, "input_tokens": 3604}
+{"tid": "T-7ff8c6", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 2}, "passed": true, "prompt_chars": 14200, "input_tokens": 3885}
+{"tid": "T-559d6c", "form": "fold", "repeat": 0, "kind": "removed_requirement", "answer": {"revision": "v08", "requirement": "R4"}, "passed": true, "prompt_chars": 15923, "input_tokens": 4415}
+{"tid": "T-fcce06", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 14804, "input_tokens": 4163}
+{"tid": "T-ad23c0", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v05"}, "passed": true, "prompt_chars": 15368, "input_tokens": 4359}
+{"tid": "T-a7ea12", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 2}, "passed": false, "prompt_chars": 17377, "input_tokens": 4953}
+{"tid": "T-2cacdf", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": false, "prompt_chars": 17380, "input_tokens": 4964}
+{"tid": "T-e65494", "form": "fold", "repeat": 0, "kind": "added_requirement", "answer": {"revision": "v07", "requirement": "R9"}, "passed": true, "prompt_chars": 12730, "input_tokens": 3554}
+{"tid": "T-5be970", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 17408, "input_tokens": 4956}
+{"tid": "T-189ba2", "form": "fold", "repeat": 0, "kind": "removed_requirement", "answer": {"revision": "v07", "requirement": "R6"}, "passed": true, "prompt_chars": 18312, "input_tokens": 5061}
+{"tid": "T-7d4d3f", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 13643, "input_tokens": 3763}
+{"tid": "T-c13287", "form": "fold", "repeat": 0, "kind": "owner_change", "answer": {"revision": "v04", "owner": "Head of Information Security"}, "passed": true, "prompt_chars": 13559, "input_tokens": 3783}
+{"tid": "T-6ccb52", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 13577, "input_tokens": 3745}
+{"tid": "T-114ecb", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v07"}, "passed": true, "prompt_chars": 13589, "input_tokens": 3749}
+{"tid": "T-d84601", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": true, "prompt_chars": 15795, "input_tokens": 4412}
+{"tid": "T-49bb04", "form": "fold", "repeat": 0, "kind": "introduced_in", "answer": {"revision": "v06"}, "passed": false, "prompt_chars": 15361, "input_tokens": 4360}
+{"tid": "T-bda07e", "form": "fold", "repeat": 0, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 14052, "input_tokens": 3884}
+{"tid": "T-24d676", "form": "fold", "repeat": 0, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 18191, "input_tokens": 5034}
+{"tid": "T-1aa10f", "form": "fold", "repeat": 0, "kind": "current_value", "answer": {"value": 6}, "passed": true, "prompt_chars": 14479, "input_tokens": 4018}
+{"tid": "T-ff0cbc", "form": "fold", "repeat": 0, "kind": "added_requirement", "answer": {"revision": "v04", "requirement": "R9"}, "passed": true, "prompt_chars": 19251, "input_tokens": 5187}
+{"tid": "T-73df3b", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v02"}, "passed": false, "prompt_chars": 24960, "input_tokens": 6781}
+{"tid": "T-73df3b", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 17652, "input_tokens": 4908}
+{"tid": "T-eeb8ed", "form": "full", "repeat": 1, "kind": "current_value", "answer": {"value": 4}, "passed": true, "prompt_chars": 24616, "input_tokens": 6681}
+{"tid": "T-eeb8ed", "form": "fold", "repeat": 1, "kind": "current_value", "answer": {"value": 4}, "passed": true, "prompt_chars": 19191, "input_tokens": 5182}
+{"tid": "T-5e8199", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 22065, "input_tokens": 6037}
+{"tid": "T-5e8199", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v07"}, "passed": false, "prompt_chars": 14800, "input_tokens": 4171}
+{"tid": "T-e44ab3", "form": "full", "repeat": 1, "kind": "added_requirement", "answer": {"revision": "v05", "requirement": "R9"}, "passed": true, "prompt_chars": 19542, "input_tokens": 5344}
+{"tid": "T-e44ab3", "form": "fold", "repeat": 1, "kind": "added_requirement", "answer": {"revision": "v05", "requirement": "R9"}, "passed": true, "prompt_chars": 13659, "input_tokens": 3866}
+{"tid": "T-64658e", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 22065, "input_tokens": 6037}
+{"tid": "T-64658e", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v07"}, "passed": false, "prompt_chars": 14800, "input_tokens": 4171}
+{"tid": "T-b50c5b", "form": "full", "repeat": 1, "kind": "added_requirement", "answer": {"revision": "v04", "requirement": "R9"}, "passed": true, "prompt_chars": 24675, "input_tokens": 6688}
+{"tid": "T-b50c5b", "form": "fold", "repeat": 1, "kind": "added_requirement", "answer": {"revision": "v04", "requirement": "R9"}, "passed": true, "prompt_chars": 19250, "input_tokens": 5189}
+{"tid": "T-047a09", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v07"}, "passed": true, "prompt_chars": 20540, "input_tokens": 5494}
+{"tid": "T-047a09", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v02"}, "passed": false, "prompt_chars": 13388, "input_tokens": 3705}
+{"tid": "T-2e1d53", "form": "full", "repeat": 1, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 24881, "input_tokens": 6760}
+{"tid": "T-2e1d53", "form": "fold", "repeat": 1, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 17573, "input_tokens": 4887}
+{"tid": "T-f76e99", "form": "full", "repeat": 1, "kind": "removed_requirement", "answer": {"revision": "v03", "requirement": "R5"}, "passed": true, "prompt_chars": 26920, "input_tokens": 7311}
+{"tid": "T-f76e99", "form": "fold", "repeat": 1, "kind": "removed_requirement", "answer": {"revision": "v08", "requirement": "R5"}, "passed": false, "prompt_chars": 17410, "input_tokens": 4962}
+{"tid": "T-08fb24", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 19862, "input_tokens": 5378}
+{"tid": "T-08fb24", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 14069, "input_tokens": 3893}
+{"tid": "T-7fa883", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 19816, "input_tokens": 5366}
+{"tid": "T-7fa883", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 0}, "passed": false, "prompt_chars": 14023, "input_tokens": 3881}
+{"tid": "T-186165", "form": "full", "repeat": 1, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 20456, "input_tokens": 5503}
+{"tid": "T-186165", "form": "fold", "repeat": 1, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 14108, "input_tokens": 3871}
+{"tid": "T-0fd77c", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 22357, "input_tokens": 6032}
+{"tid": "T-0fd77c", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v06"}, "passed": false, "prompt_chars": 14787, "input_tokens": 4096}
+{"tid": "T-1e7db0", "form": "full", "repeat": 1, "kind": "removed_requirement", "answer": {"revision": "v06", "requirement": "R6"}, "passed": true, "prompt_chars": 20486, "input_tokens": 5552}
+{"tid": "T-1e7db0", "form": "fold", "repeat": 1, "kind": "removed_requirement", "answer": {"revision": "v06", "requirement": "R6"}, "passed": true, "prompt_chars": 14526, "input_tokens": 4029}
+{"tid": "T-0f2880", "form": "full", "repeat": 1, "kind": "current_value", "answer": {"value": 24}, "passed": true, "prompt_chars": 20469, "input_tokens": 5534}
+{"tid": "T-0f2880", "form": "fold", "repeat": 1, "kind": "current_value", "answer": {"value": 12}, "passed": false, "prompt_chars": 13507, "input_tokens": 3773}
+{"tid": "T-78016b", "form": "full", "repeat": 1, "kind": "removed_requirement", "answer": {"revision": "v05", "requirement": "R8"}, "passed": true, "prompt_chars": 19922, "input_tokens": 5410}
+{"tid": "T-78016b", "form": "fold", "repeat": 1, "kind": "removed_requirement", "answer": {"revision": "v05", "requirement": "R8"}, "passed": true, "prompt_chars": 12664, "input_tokens": 3594}
+{"tid": "T-79a96b", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": true, "prompt_chars": 27164, "input_tokens": 7320}
+{"tid": "T-79a96b", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": true, "prompt_chars": 18157, "input_tokens": 5007}
+{"tid": "T-6e6fa1", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 19862, "input_tokens": 5378}
+{"tid": "T-6e6fa1", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 0}, "passed": false, "prompt_chars": 14069, "input_tokens": 3893}
+{"tid": "T-1d2e91", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 24323, "input_tokens": 6645}
+{"tid": "T-1d2e91", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 15334, "input_tokens": 4348}
+{"tid": "T-3c0fab", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": false, "prompt_chars": 19584, "input_tokens": 5356}
+{"tid": "T-3c0fab", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v06"}, "passed": false, "prompt_chars": 13701, "input_tokens": 3878}
+{"tid": "T-881d64", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 20014, "input_tokens": 5420}
+{"tid": "T-881d64", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 12756, "input_tokens": 3604}
+{"tid": "T-7ff8c6", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 3}, "passed": false, "prompt_chars": 20548, "input_tokens": 5517}
+{"tid": "T-7ff8c6", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 2}, "passed": true, "prompt_chars": 14200, "input_tokens": 3885}
+{"tid": "T-559d6c", "form": "full", "repeat": 1, "kind": "removed_requirement", "answer": {"revision": "v08", "requirement": "R4"}, "passed": true, "prompt_chars": 24842, "input_tokens": 6753}
+{"tid": "T-559d6c", "form": "fold", "repeat": 1, "kind": "removed_requirement", "answer": {"revision": "v08", "requirement": "R4"}, "passed": true, "prompt_chars": 15923, "input_tokens": 4415}
+{"tid": "T-fcce06", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 22069, "input_tokens": 6029}
+{"tid": "T-fcce06", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 14804, "input_tokens": 4163}
+{"tid": "T-ad23c0", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v05"}, "passed": true, "prompt_chars": 24357, "input_tokens": 6656}
+{"tid": "T-ad23c0", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v05"}, "passed": true, "prompt_chars": 15368, "input_tokens": 4359}
+{"tid": "T-a7ea12", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 4}, "passed": false, "prompt_chars": 26887, "input_tokens": 7302}
+{"tid": "T-a7ea12", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 2}, "passed": false, "prompt_chars": 17377, "input_tokens": 4953}
+{"tid": "T-2cacdf", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 26890, "input_tokens": 7313}
+{"tid": "T-2cacdf", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": false, "prompt_chars": 17380, "input_tokens": 4964}
+{"tid": "T-e65494", "form": "full", "repeat": 1, "kind": "added_requirement", "answer": {"revision": "v07", "requirement": "R9"}, "passed": true, "prompt_chars": 19810, "input_tokens": 5385}
+{"tid": "T-e65494", "form": "fold", "repeat": 1, "kind": "added_requirement", "answer": {"revision": "v07", "requirement": "R9"}, "passed": true, "prompt_chars": 12730, "input_tokens": 3554}
+{"tid": "T-5be970", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 26918, "input_tokens": 7305}
+{"tid": "T-5be970", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v08"}, "passed": true, "prompt_chars": 17408, "input_tokens": 4956}
+{"tid": "T-189ba2", "form": "full", "repeat": 1, "kind": "removed_requirement", "answer": {"revision": "v07", "requirement": "R6"}, "passed": true, "prompt_chars": 24540, "input_tokens": 6687}
+{"tid": "T-189ba2", "form": "fold", "repeat": 1, "kind": "removed_requirement", "answer": {"revision": "v07", "requirement": "R6"}, "passed": true, "prompt_chars": 18312, "input_tokens": 5061}
+{"tid": "T-7d4d3f", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 20459, "input_tokens": 5491}
+{"tid": "T-7d4d3f", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 13643, "input_tokens": 3763}
+{"tid": "T-c13287", "form": "full", "repeat": 1, "kind": "owner_change", "answer": {"revision": "v04", "owner": "Head of Information Security"}, "passed": true, "prompt_chars": 20521, "input_tokens": 5544}
+{"tid": "T-c13287", "form": "fold", "repeat": 1, "kind": "owner_change", "answer": {"revision": "v04", "owner": "Head of Information Security"}, "passed": true, "prompt_chars": 13559, "input_tokens": 3783}
+{"tid": "T-6ccb52", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 20393, "input_tokens": 5473}
+{"tid": "T-6ccb52", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 13577, "input_tokens": 3745}
+{"tid": "T-114ecb", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v02"}, "passed": false, "prompt_chars": 20405, "input_tokens": 5477}
+{"tid": "T-114ecb", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v07"}, "passed": true, "prompt_chars": 13589, "input_tokens": 3749}
+{"tid": "T-d84601", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": true, "prompt_chars": 22521, "input_tokens": 6133}
+{"tid": "T-d84601", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v04"}, "passed": true, "prompt_chars": 15795, "input_tokens": 4412}
+{"tid": "T-49bb04", "form": "full", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v09"}, "passed": true, "prompt_chars": 24350, "input_tokens": 6657}
+{"tid": "T-49bb04", "form": "fold", "repeat": 1, "kind": "introduced_in", "answer": {"revision": "v06"}, "passed": false, "prompt_chars": 15361, "input_tokens": 4360}
+{"tid": "T-bda07e", "form": "full", "repeat": 1, "kind": "changes_count", "answer": {"count": 1}, "passed": true, "prompt_chars": 19845, "input_tokens": 5369}
+{"tid": "T-bda07e", "form": "fold", "repeat": 1, "kind": "changes_count", "answer": {"count": 0}, "passed": false, "prompt_chars": 14052, "input_tokens": 3884}
+{"tid": "T-24d676", "form": "full", "repeat": 1, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 24419, "input_tokens": 6660}
+{"tid": "T-24d676", "form": "fold", "repeat": 1, "kind": "current_value", "answer": {"value": 12}, "passed": true, "prompt_chars": 18191, "input_tokens": 5034}
+{"tid": "T-1aa10f", "form": "full", "repeat": 1, "kind": "current_value", "answer": {"value": 6}, "passed": true, "prompt_chars": 20439, "input_tokens": 5541}
+{"tid": "T-1aa10f", "form": "fold", "repeat": 1, "kind": "current_value", "answer": {"value": 6}, "passed": true, "prompt_chars": 14479, "input_tokens": 4018}
+{"tid": "T-ff0cbc", "form": "full", "repeat": 1, "kind": "added_requirement", "answer": {"revision": "v04", "requirement": "R9"}, "passed": true, "prompt_chars": 24676, "input_tokens": 6686}
+{"tid": "T-ff0cbc", "form": "fold", "repeat": 1, "kind": "added_requirement", "answer": {"revision": "v04", "requirement": "R9"}, "passed": true, "prompt_chars": 19251, "input_tokens": 5187}
