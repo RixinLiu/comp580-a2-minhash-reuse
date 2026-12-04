@@ -11,7 +11,6 @@ Three files hold the implementation; everything else runs or measures them.
 | `analyze.py` | Builds the tables and figures in the report from those records, including the threshold sweep. |
 | `reading.py` | Controlled comparison of full and folded text: the model answers each `revisions` task from fixed reading. |
 | `test_reuse.py` | Model-free checks of the three files above. |
-| `vertex.py` | Optional launcher: the same `run.py`, with the model reached through Vertex AI instead of an API key. |
 
 The assignment repository and the Spartacus harness are git submodules under `vendor/`, pinned to
 the commits the experiments used. Neither is modified.
@@ -31,31 +30,19 @@ library; `analyze.py` needs `matplotlib` for the figures.
 ## Reproducing the experiments
 
 ```sh
-# the four configurations on the eight datasets of the report (these are the defaults)
-python3 run.py --datasets tickets bugs docs citations hosts configs code revisions \
-               --configs baseline task content both
-
-# the fixed-reading comparison of full and folded text (160 model requests)
-python3 reading.py
-
-# tables, threshold sweep and figures
-python3 analyze.py --sweep
-
-# the report
-report/build.sh
+python3 run.py --out rerun                     # 8 datasets x 4 configurations
+python3 reading.py --out rerun/reading.jsonl   # full text against folds on revisions (160 requests)
+python3 analyze.py --results rerun --sweep     # tables, threshold replay, figures
 ```
 
-The records in `results/` were produced with the model served by Vertex AI:
-`python3 vertex.py <gcp-project>` takes the same arguments as `run.py`.
-
-`results/` holds the records of the reported runs; delete it to start from nothing.
-`run.py` writes one JSON line per task to `results/<dataset>.<config>.jsonl` and resumes from those
-files, so an interrupted run continues where it stopped. The key can also be put in a `.env` file
-beside `run.py`. Useful options: `--limit N` (first N tasks
-of each dataset), `--workers N` (agent runs in flight), `--rpm N` (stay under a requests-per-minute
-quota; the time spent waiting is excluded from the reported times), `--threshold X` (fix the
-task-reuse threshold instead of deriving it from the history). A dataset can also be given as a path
-to any directory with the same layout (`env/`, `verify.py`).
+`results/` holds the records of the reported runs; `python3 analyze.py --sweep` rebuilds the tables
+and figures from them without a key. `run.py` writes one JSON line per task to
+`<out>/<dataset>.<config>.jsonl` and resumes from those files, so an interrupted run continues
+where it stopped and a new run needs its own `--out`. The key can also be put in a `.env` file
+beside `run.py`. Options: `--datasets`, `--configs`, `--limit N` (first N tasks of each dataset),
+`--workers N` (agent runs in flight), `--rpm N` (stay under a requests-per-minute quota; waiting
+time is excluded from the reported times), `--threshold X` (fix the task-reuse threshold). A
+dataset can also be given as a path to any directory with the same layout (`env/`, `verify.py`).
 
 The model (`gemini-3.5-flash-lite`), the prompt, the tool set and the turn limit are constants at
 the top of `run.py` and are the same in every configuration. MinHash uses a fixed seed
