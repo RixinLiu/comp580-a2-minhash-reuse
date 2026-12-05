@@ -109,13 +109,15 @@ target, or the DOI of a citation). Then the wording of the duplicate does not ma
 only needed to find the record. The agent can be skipped completely when a verified record has the
 same fields, its text is similar enough for that dataset, and no other matching record disagrees.
 
-**Q2. Is high similarity sufficient?** No. Ticket T-e08d15 and history record H-1b89e5 have the
-same product, error code, platform, subject, greeting and closing. Only one sentence is different:
-"The plan was upgraded yesterday; the app still displays the old quota" vs. "The team plan was
-bought for ten seats; we have twenty people now". Their Jaccard similarity is 0.53 (the MinHash
-estimate is 0.56), but the verified answers are R-02 and R-17. My policy rejects this pair because
-0.53 is below 0.60. The check uses the exact similarity, because an estimate that comes out too
-high could push such a pair over the threshold.
+**Q2. Is high similarity sufficient?** No. Here is a pair from `tickets`. A new ticket and an old
+one in the history are both about "storage quota exceeded" in the same product on macOS, and they
+have the same subject line, greeting, troubleshooting steps and signature. Only the middle part is
+different. The new ticket says "The plan was upgraded yesterday; the app still displays the old
+quota" and the old one says "The team plan was bought for ten seats; we have twenty people now".
+The first is fixed by signing out and in again, the second by buying more storage, so reusing the
+old answer would be wrong. Their Jaccard similarity is 0.53 (the MinHash estimate is 0.56) and my
+policy rejects the pair because 0.53 is below 0.60. The check uses the exact similarity, because
+an estimate that comes out too high could push such a pair over the threshold.
 
 **Q3. How does the threshold affect performance?** A lower threshold finds more duplicates, but at
 some point it lets hard negatives in. On `tickets` there are 12 reuses at 0.80, 20 at 0.60, and 27
