@@ -6,40 +6,44 @@ Code: \url{https://github.com/RixinLiu/comp580-a2-minhash-reuse}
 
 # 1. Implementation
 
-**MinHash and LSH (`minhash.py`).** Text is lower-cased and split into words; every three
-consecutive words form a shingle, hashed to 64 bits with BLAKE2b. A signature holds the minima of
-128 hash functions $h_i(x) = (a_i x + b_i) \bmod (2^{61}-1)$ drawn with a fixed seed, and the
-fraction of equal components estimates the Jaccard similarity $J$. The LSH index stores a signature
-under $b$ bands of $r$ rows; two items are candidates when one band is equal.
+**minhash.py.** I lowercase the text, split it into words and take every 3 consecutive words as a
+shingle. Each shingle is hashed to a 64-bit integer with BLAKE2b. The 128 hash functions are
+$h_i(x) = (a_i x + b_i) \bmod (2^{61}-1)$, with $a_i$ and $b_i$ drawn once from a fixed seed. The
+signature is the 128 minima, and the fraction of positions where two signatures agree is the
+estimate of their Jaccard similarity $J$. For search I use banded LSH: the signature is cut into
+$b$ bands of $r$ rows, and two items are candidates if they agree on at least one band.
 
-**Task-level reuse (`policy.py`).** A verified answer is returned without running the agent only
-if a record passes four tests:
+**policy.py (task-level reuse).** For an incoming task I first get candidates from an LSH index
+over the history. I use $b=64$ and $r=2$, which still finds a pair with $J=0.2$ with probability
+0.93. The answer of a candidate is reused only if
 
-1. *Retrieval*: it is an LSH candidate ($b=64$, $r=2$: found with probability 0.93 at $J=0.2$).
-2. *Validation*: the fields that the dataset's `INSTRUCTIONS.md` lists under "Validation" are
-   equal after normalisation (product, error code and platform for `tickets`; scenario, kind and
-   target for the corpus datasets).
-3. *Similarity*: the exact Jaccard similarity of the shingle sets reaches a threshold.
-4. *Agreement*: all records that pass tests 1-3 carry the same answer.
+- the fields that `INSTRUCTIONS.md` lists under "Validation" match after normalization (product,
+  error code and platform for `tickets`; scenario, kind and target for the corpus datasets),
+- the exact Jaccard similarity of the two shingle sets is at least the threshold, and
+- all candidates that pass these two checks have the same answer.
 
-The threshold comes from `env/` only. It is 0 where `INSTRUCTIONS.md` says equal fields identify
-the same item (`docs`, `citations`, corpus datasets) and 0.60 where it says they are "necessary,
-not sufficient" (`tickets`, `bugs`); two history records with equal fields and different answers
-raise it to their similarity plus 0.05. An agent answer is indexed only after `verify.py` passes
-it.
+Otherwise the agent runs as usual, and its answer goes into the index only after `verify.py` passes
+it. The threshold is set from the files in `env/`. It is 0 when `INSTRUCTIONS.md` says that equal
+fields identify the same item (`docs`, `citations`, the corpus datasets), and 0.60 when it says the
+fields are "necessary, not sufficient" (`tickets`, `bugs`). If the history contains two records
+with the same fields but different answers, the threshold is raised to their similarity + 0.05.
 
-**Content-level reuse (`content.py`).** MinHash over number-masked shingles finds earlier tool
-outputs of the same run with estimated similarity of at least 0.5. The new output is replaced by a
-`[reuse]` header naming the earlier output plus an exact, unmasked line diff against it, so every
-changed number, identifier or setting is returned verbatim. If the fold is longer than 80 % of the
-output, the agent gets the original. A unit test rebuilds the original from every fold.
+**content.py (content-level reuse).** Within one agent run I keep the tool outputs that were
+returned in full. For a new output, MinHash finds earlier outputs with estimated similarity of at
+least 0.5. Numbers are masked for this step so that files which differ only in values still match.
+Then I take an ordinary line diff against the best match, this time without masking, and return a
+`[reuse]` header that names the earlier output, followed by the changed lines. The diff is exact,
+so a changed number, identifier or setting always shows up verbatim. If the folded version is not
+at least 20% shorter, the original output is returned. `test_reuse.py` checks that the original can
+be rebuilt from every fold.
 
 # 2. Results
 
-Datasets: `tickets`, `bugs`, `docs`, `citations`, `hosts`, `configs`, `code`, `revisions` (420
-tasks). The four configurations use the unmodified Spartacus harness with `gemini-3.5-flash-lite`
-and the same prompt, tools and turn limit; `content` passes the output of `read_file`, `bash` and
-`grep` through `content.py`. Each configuration was run once.
+I used `tickets`, `bugs`, `docs`, `citations`, `hosts`, `configs`, `code` and `revisions`, 420
+tasks in total. All four configurations run the unmodified Spartacus harness with
+`gemini-3.5-flash-lite`, the same prompt, the same tools and the same turn limit. With content
+reuse on, the output of `read_file`, `bash` and `grep` goes through `content.py`. Every
+configuration was run once.
 
 | config | accuracy | reused (wrong) | requests | tool calls | input tokens | time (s) | overhead (s) |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -48,85 +52,99 @@ and the same prompt, tools and turn limit; `content` passes the output of `read_
 | content | 91.9% | - | 5,483 (-1%) | 5,063 (-1%) | 51.1M (-2%) | 4,695 (-6%) | 23.5 |
 | both | 93.3% | 147 (0) | 3,829 (-31%) | 3,556 (-31%) | 36.8M (-30%) | 3,207 (-36%) | 17.7 |
 
-: Totals over 420 tasks. Overhead is MinHash index construction, lookups and content processing.
-Per-dataset numbers are in `results/summary.md`.
+: Totals over the 420 tasks. Overhead is the time spent in my MinHash code (building the index,
+lookups, content processing). Per-dataset numbers are in `results/summary.md`.
 
-![Cost of each configuration as a percentage of the baseline, per dataset.](figures/cost_by_dataset.png){width=88%}
+Task-level reuse works well. 150 of the 420 tasks were answered directly from the index and none
+of these answers was wrong. This removes about a third of the requests, tool calls and input
+tokens. A reused task costs a 1.4 ms lookup, while an agent run takes on average 13 requests, 125k
+input tokens and 11.9 s. Figure 1 shows the costs per dataset.
 
-**Task-level reuse** answered 150 of 420 tasks without the agent, none wrongly, and cut input
-tokens by 31 %. A reused task costs a 1.4 ms lookup instead of 13 requests, 125,000 input tokens
-and 11.9 s. Figure 1 gives the costs per dataset. Replaying the stream at other thresholds
-(Figure 2) shows:
+![Cost of each configuration relative to the baseline (= 100%), per dataset.](figures/cost_by_dataset.png){width=80%}
 
-![Tasks reused (upper rows) and wrong answers reused (lower rows) against the similarity threshold, replayed without the model. Dashed line: the threshold derived from the history.](figures/threshold.png){width=68%}
+I also replayed the task streams offline with thresholds from 0 to 1 (Figure 2).
 
-- `tickets`, fields validated: 27 reuses with 8 wrong at 0.50, 20 with none wrong from 0.55 to
-  0.65, 12 at 0.80. Hard negatives have similarity 0.49-0.53 to the record they imitate, reused
-  duplicates 0.65 or more.
-- With the MinHash estimate in place of the exact similarity, 3 wrong answers are reused at 0.55:
-  the estimate is off by up to 0.12.
-- Without field validation, every threshold below 1.0 reuses a wrong answer on some dataset (78
-  wrong of 181 reused at 0.60).
+- On `tickets`, with the fields validated, a threshold of 0.50 reuses 27 tasks but 8 of them are
+  wrong. From 0.55 to 0.65 it reuses 20 with none wrong, and at 0.80 only 12. Hard negatives have
+  similarity 0.49-0.53 to the record they imitate and real duplicates 0.65 or more, so 0.60 lies
+  in the gap.
+- If I compare the MinHash estimate instead of the exact Jaccard similarity, 3 wrong answers get
+  through at 0.55. The estimate is off by up to 0.12, which is as wide as that gap. That is why the
+  final check uses the exact value.
+- Without the field check no threshold below 1.0 is safe: at 0.60, 78 of 181 reused answers are wrong.
 
-**Content-level reuse** did not help in the agent runs. Reading every file of a scenario in turn,
-it removes 32 % (`hosts`), 40 % (`configs`), 56 % (`code`) and 41 % (`revisions`) of the
-characters, but the agent mostly searches with `grep` instead of reading similar files one by one,
-so only 234 of 4,022 tool outputs were folded. The 2 % change in input tokens is smaller than the
-variation between two runs: the 270 tasks that `task` did not reuse were solved by the same plain
-agent in `baseline` and `task`, and their input tokens differ by 10 %. On `revisions`, 47 of 50
-agent runs passed without folding and 41 of 50 with it. Given every revision in order in one
-request (`reading.py`), the model answers 70 of 80 questions from the full text and 57 of 80 from
-the folds, with 30 % fewer input tokens: the folds lose no information, but the model reads
-differences worse than full text.
+![Tasks reused (upper rows) and wrong answers reused (lower rows) per threshold. Dashed: the threshold my policy picks.](figures/threshold.png){width=57%}
 
-![](figures/efficiency_vs_correctness.png){width=35%} ![](figures/overhead_vs_savings.png){width=37%}
+Content-level reuse did not pay off in the agent runs. If I pass every file of a scenario through
+it one after another, it removes 32% of the characters on `hosts`, 40% on `configs`, 56% on `code`
+and 41% on `revisions`. But the agent rarely reads files this way, it mostly uses `grep`. Only 234
+of 4,022 tool outputs were folded and input tokens went down by 2%. This is within noise: the 270
+tasks that were not reused in `task` are solved by the same plain agent as in `baseline`, and their
+token totals still differ by 10% between the two runs.
 
-*Figure 3. Left: input tokens saved against change in accuracy, one point per dataset and
-configuration. Right: time spent in the MinHash code against agent time saved, `both`.*
+Accuracy on `revisions` also went down. On the 25 tasks that the agent ran in all four
+configurations, 47 of 50 runs passed without folding and 41 of 50 with it. To check whether folding
+is the cause, I ran a separate test (`reading.py`) where the model gets all revisions of a document
+in order in a single request, either as full text or folded. With full text it answered 70 of 80
+questions correctly and with folds 57 of 80, using 30% fewer input tokens. The folds contain the
+same information, so the model is just worse at answering from diffs than from full text.
 
-**Overhead.** Building a dataset's index takes 0.08-0.69 s, a lookup 1.4 ms, the content layer
-5.8 ms per tool output. `task` spends 2.9 s to save 1,872 s.
+The overhead is small. Building the index takes 0.08-0.69 s per dataset and a lookup 1.4 ms, which
+adds up to 2.9 s for `task` against 1,872 s of agent time saved. The content layer needs 5.8 ms per
+tool output.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.29\textwidth]{figures/efficiency_vs_correctness.png}\hspace{2em}
+\includegraphics[width=0.31\textwidth]{figures/overhead_vs_savings.png}
+\caption{Left: tokens saved vs. change in accuracy, per dataset and configuration. Right: MinHash time vs. agent time saved (\texttt{both}).}
+\end{figure}
 
 # 3. Discussion
 
-**1. When is task reuse beneficial?** When the stream repeats requests whose identity can be
-checked: here 36 % of the tasks. The most suitable tasks are those whose instructions name the
-fields that decide the answer (scenario, kind and target; a citation's DOI): a duplicate can then
-be reworded freely and MinHash only has to retrieve it. The agent run is eliminated when a
-verified record has equal fields, the text is similar enough for that dataset, and all such
-records agree.
+**Q1. When is task reuse beneficial?** When the same request comes in more than once (36% of the
+tasks in my runs) and there is a reliable way to tell that it is the same request. The best
+case is a dataset whose instructions say which fields determine the answer (scenario, kind and
+target, or the DOI of a citation). Then the wording of the duplicate does not matter and MinHash is
+only needed to find the record. The agent can be skipped completely when a verified record has the
+same fields, its text is similar enough for that dataset, and no other matching record disagrees.
 
-**2. Is high similarity sufficient?** No. Ticket T-e08d15 and history record H-1b89e5 share
-product, error code, platform, subject, greeting and closing (exact similarity 0.53, estimate
-0.56) and differ in one sentence: "The plan was upgraded yesterday; the app still displays the old
-quota" against "The team plan was bought for ten seats; we have twenty people now". The verified
-answers are R-02 and R-17. The policy declines the pair because 0.53 is below 0.60, and it
-compares exact similarities so that the estimate's error cannot lift the pair over the threshold.
+**Q2. Is high similarity sufficient?** No. Ticket T-e08d15 and history record H-1b89e5 have the
+same product, error code, platform, subject, greeting and closing. Only one sentence is different:
+"The plan was upgraded yesterday; the app still displays the old quota" vs. "The team plan was
+bought for ten seats; we have twenty people now". Their Jaccard similarity is 0.53 (the MinHash
+estimate is 0.56), but the verified answers are R-02 and R-17. My policy rejects this pair because
+0.53 is below 0.60. The check uses the exact similarity, because an estimate that comes out too
+high could push such a pair over the threshold.
 
-**3. How does the threshold affect performance?** Lowering it finds more duplicates and then
-admits hard negatives: on `tickets` 12 reuses at 0.80, 20 at 0.60, 27 with 8 wrong at 0.50. A
-single threshold is not appropriate: the best one without a wrong reuse (0.55) reuses 127 tasks in
-the replay and the per-dataset thresholds 147, because six datasets need no similarity test once
-the fields match (their reworded duplicates have similarity as low as 0.07).
+**Q3. How does the threshold affect performance?** A lower threshold finds more duplicates, but at
+some point it lets hard negatives in. On `tickets` there are 12 reuses at 0.80, 20 at 0.60, and 27
+at 0.50 of which 8 are wrong. I don't think one threshold fits all datasets. The best single
+threshold without a wrong reuse is 0.55 and it reuses 127 tasks in the replay, while per-dataset
+thresholds reuse 147. The difference comes from the six datasets where matching fields are already
+enough. There a reworded duplicate can have similarity as low as 0.07, so a threshold only
+loses correct reuses.
 
-**4. When is content-level reuse effective?** When the agent reads several near-copies in full: on
-`revisions`, with every revision read in order, the folds need 30 % fewer input tokens. On `logs`
-it saves nothing: every line has its own timestamp and request id, so no line is equal and the
-layer returns the original.
+**Q4. When is content-level reuse effective?** When the agent reads several nearly identical files
+in full. On `revisions`, with all versions read in order, the folded input has 30% fewer tokens. On
+`logs` it saves nothing. Every log line has its own timestamp and request id, so no two lines are
+equal and `content.py` returns the original.
 
-**5. Which optimization is more valuable?** Task-level reuse. It removes whole runs (-31 % tokens,
--32 % tool calls, -38 % time), made no wrong reuse and did not lower accuracy. Content-level reuse
-changed each cost by a few percent at most and cost accuracy on `revisions`. I would use
-task-level reuse whenever requests repeat and verified answers exist, and content-level reuse only
-when requests are unique and each needs many large near-identical files read in full.
+**Q5. Which optimization is more valuable?** Task-level reuse. It skips whole agent runs (-31%
+tokens, -32% tool calls, -38% time), it never reused a wrong answer, and accuracy did not go down.
+Content-level reuse changed the costs by a few percent at most and it hurt accuracy on `revisions`.
+I would turn on task-level reuse whenever requests repeat and verified answers are available, and
+content-level reuse only if the requests are all different, each needs many large and nearly
+identical files read in full, and the model is known to work well with diffs.
 
-**6. Limitations.** Lexical similarity is not equivalence: four `tickets` tasks with the same
-fields and the same answer as their nearest record have similarity 0.21-0.32 and were not reused,
-while hard negatives reach 0.53 because a ticket is mostly greeting and closing and the cause is
-one sentence. Overhead outweighs savings where nothing repeats: on `logs` and `threads` the
-content layer spends 6-8 ms per file and folds nothing. Improvement: before computing the
-similarity, drop the shingles shared by history records with equal fields and different answers
-(the common template), so that the similarity measures the cause sentence.
+**Q6. What are the limitations?** MinHash only sees word overlap. Four `tickets` tasks have the
+same fields and the same correct answer as their nearest history record, but their similarity is
+only 0.21-0.32, so they were not reused. Hard negatives reach 0.53 because most of a ticket is
+greeting and closing and the actual cause is one sentence. The overhead is
+wasted when nothing repeats: on `logs` and `threads` the content layer spends 6-8 ms per file and
+never folds anything. One improvement would be to remove the template before comparing, i.e. drop
+the shingles that are shared by history records with the same fields but different answers. Then
+the similarity is measured on the sentence that describes the cause.
 
 # Reproduce
 
@@ -135,10 +153,9 @@ git clone --recursive https://github.com/RixinLiu/comp580-a2-minhash-reuse
 cd comp580-a2-minhash-reuse
 export GEMINI_API_KEY=...
 python3 run.py --out rerun                     # 8 datasets x 4 configurations
-python3 reading.py --out rerun/reading.jsonl   # full text against folds on revisions
+python3 reading.py --out rerun/reading.jsonl   # full text vs. folds on revisions
 python3 analyze.py --results rerun --sweep     # tables, threshold replay, figures
 ```
 
-`results/` holds the reported records; `python3 analyze.py --sweep` rebuilds the tables and
-figures from them without a key. The MinHash seed is fixed (`minhash.SEED = 580`). `hidden/` is
-read only by each dataset's `verify.py`.
+My records are in `results/`; `python3 analyze.py --sweep` rebuilds the tables and figures from them
+without an API key. The seed is fixed (`minhash.SEED = 580`) and `hidden/` is only read by `verify.py`.
